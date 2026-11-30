@@ -3,8 +3,8 @@
 > **Автоматически валидированный каталог серверов для работы в белых списках мобильных операторов РФ и обхода DPI.**
 > Все серверы протестированы на сквозное соединение с **YouTube** и ресурсами Google.
 
-📅 **Последнее обновление:** `2026-11-26 12:56:16 UTC`  
-⚡ **Проверенных рабочих серверов:** `51` шт. (из них строго в БС: `4` шт.)
+📅 **Последнее обновление:** `2026-11-30 22:05:43 UTC`  
+⚡ **Проверенных рабочих серверов:** `43` шт. (из них строго в БС: `1` шт.)
 
 ---
 
@@ -42,9 +42,9 @@
 | 15 | **AirLink** | `Универсальный` | 0 | [zxc67](https://gitverse.ru/zxc67/generator) |
 | 16 | **Dequar** | `БС` | 0 | [dequar](https://github.com/dequar/deqwl) |
 | 17 | **RaViraNet** | `Премиум` | 0 | [btsk161](https://github.com/btsk161/Freeinternet_byMygalaru.github.io) |
-| 18 | **Luxxuria** | `Non-RU` | 0 | [luxxuria](https://github.com/luxxuria/harvester) |
+| 18 | **Luxxuria** | `Non-RU` | **1** | [luxxuria](https://github.com/luxxuria/harvester) |
 | 19 | **Severny LTE** | `LTE БС` | 0 | [Severny](https://tri.su/nwkL7) |
-| 20 | **Shatak** | `RU VLESS` | 0 | [ShatakVPN](https://github.com/ShatakVPN/ConfigForge-V2Ray) |
+| 20 | **Shatak** | `RU VLESS` | **3** | [ShatakVPN](https://github.com/ShatakVPN/ConfigForge-V2Ray) |
 | 21 | **Ghost** | `БС` | 0 | [ewecrow78-gif](https://github.com/ewecrow78-gif/whitelist1) |
 | 22 | **VPN From Kirill** | `Free` | 0 | [Kirill](https://free.vpn-from-kirill.workers.dev/) |
 | 23 | **HardVPN** | `LTE БС` | 0 | [ksenkovsolo](https://github.com/ksenkovsolo/HardVPN-bypass-WhiteLists-) |
@@ -56,8 +56,8 @@
 | 29 | **Gidroksi (ЧС)** | `ЧС` | 0 | [gidro](https://gidroksi.fun) |
 | 30 | **Apex (БС)** | `БС` | 0 | [bikinitw22](https://gitverse.ru/bikinitw22/apelsintel) |
 | 31 | **Apex (ЧС)** | `ЧС` | 0 | [bikinitw22](https://gitverse.ru/bikinitw22/apelsintel) |
-| 32 | **Aetris (БС)** | `БС` | 0 | [flaafix](https://github.com/flaafix/AetrisVPN-white-list-lite) |
-| 33 | **Aetris (ЧС)** | `ЧС` | 0 | [flaafix](https://github.com/flaafix/AetrisVPN-black-list) |
+| 32 | **Aetris (БС)** | `БС` | **1** | [flaafix](https://github.com/flaafix/AetrisVPN-white-list-lite) |
+| 33 | **Aetris (ЧС)** | `ЧС` | **2** | [flaafix](https://github.com/flaafix/AetrisVPN-black-list) |
 | 34 | **sch2VPN** | `Normal` | 0 | [sch2VPN](https://happy-decoder.cc) |
 | 35 | **v2crackNG sub** | `Subs` | 0 | [Junify](https://junify.fun) |
 | 36 | **ЭтоНеЯ (БС)** | `БС` | 0 | [ЭтоНеЯ](https://hub.mos.ru/kfwl/etoneya) |
@@ -66,11 +66,11 @@
 | 39 | **ЭтоНеЯ (Gemini)** | `Gemini` | 0 | [ЭтоНеЯ](https://etoneya.su) |
 | 40 | **HAPPiVPN (JSON)** | `JSON` | 0 | [gooseteam-hackers](https://github.com/gooseteam-hackers/freevpn-cracks) |
 | 41 | **HAPPiVPN (Default)** | `Default` | 0 | [gooseteam-hackers](https://github.com/gooseteam-hackers/freevpn-cracks) |
-| 42 | **KFWL (БС)** | `БС` | **1** | [KFWL](https://hub.mos.ru/kfwl/auto) |
+| 42 | **KFWL (БС)** | `БС` | 0 | [KFWL](https://hub.mos.ru/kfwl/auto) |
 | 43 | **KFWL (ЧС)** | `ЧС` | 0 | [KFWL](https://hub.mos.ru/kfwl/auto) |
 | 44 | **KFWL (Gemini)** | `Gemini` | 0 | [KFWL](https://hub.mos.ru/kfwl/auto) |
 | 45 | **KFWL (Full ЧС)** | `Full ЧС` | 0 | [KFWL](https://hub.mos.ru/kfwl/auto) |
-| 46 | **notakeys** | `Keys` | 0 | [wucrd](https://github.com/wucrd/parsing-configs) |
+| 46 | **notakeys** | `Keys` | **1** | [wucrd](https://github.com/wucrd/parsing-configs) |
 | 47 | **Sigrid VPN sub** | `Bypass` | 0 | [Sigrid VPN](https://is.wepogp.gay) |
 | 48 | **mack-a/v2ray-agent (README (install.sh))** | `GitHub Bypass` | 0 | [mack-a](https://github.com/mack-a/v2ray-agent) |
 | 49 | **Pawdroid/Free-servers (sub)** | `GitHub Bypass` | 0 | [Pawdroid](https://github.com/Pawdroid/Free-servers) |
@@ -79,11 +79,11 @@
 | 52 | **RKPchannel/RKP_bypass_configs (README (blacklist.txt))** | `GitHub Bypass` | 0 | [RKPchannel](https://github.com/RKPchannel/RKP_bypass_configs) |
 | 53 | **RKPchannel/RKP_bypass_configs (blacklist.txt)** | `GitHub Bypass` | 0 | [RKPchannel](https://github.com/RKPchannel/RKP_bypass_configs) |
 | 54 | **free18/v2ray (v.txt)** | `GitHub Bypass` | 0 | [free18](https://github.com/free18/v2ray) |
-| 55 | **free18/v2ray (README (v.txt))** | `GitHub Bypass` | 0 | [free18](https://github.com/free18/v2ray) |
+| 55 | **free18/v2ray (README (v.txt))** | `GitHub Bypass` | **3** | [free18](https://github.com/free18/v2ray) |
 | 56 | **igareck/vpn-configs-for-russia (BLACK_SS_WEAK_DPI_RUS.txt)** | `GitHub Bypass` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 57 | **igareck/vpn-configs-for-russia (BLACK_VLESS_RUS.txt)** | `GitHub Bypass` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
-| 58 | **igareck/vpn-configs-for-russia (BLACK_SS+All_RUS.txt)** | `GitHub Bypass` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
-| 59 | **igareck/vpn-configs-for-russia (Vless-Reality-White-Lists-Rus-Mobile.txt)** | `GitHub БС` | **1** | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
+| 58 | **igareck/vpn-configs-for-russia (BLACK_SS+All_RUS.txt)** | `GitHub Bypass` | **3** | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
+| 59 | **igareck/vpn-configs-for-russia (Vless-Reality-White-Lists-Rus-Mobile.txt)** | `GitHub БС` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 60 | **igareck/vpn-configs-for-russia (BLACK_VLESS_RUS_mobile.txt)** | `GitHub Bypass` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 61 | **igareck/vpn-configs-for-russia (WHITE-CIDR-RU-checked.txt)** | `GitHub БС` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 62 | **igareck/vpn-configs-for-russia (WHITE-CIDR-RU-all.txt)** | `GitHub БС` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
@@ -91,7 +91,7 @@
 | 64 | **PrinceVSFX/Hysteria2-Configs (README (Configs_list.txt))** | `GitHub Bypass` | 0 | [PrinceVSFX](https://github.com/PrinceVSFX/Hysteria2-Configs) |
 | 65 | **PrinceVSFX/Adapt-Configs (README (Adapt_VPN.txt))** | `GitHub Bypass` | 0 | [PrinceVSFX](https://github.com/PrinceVSFX/Adapt-Configs) |
 | 66 | **zieng2/wl (vless.txt)** | `GitHub Bypass` | 0 | [zieng2](https://github.com/zieng2/wl) |
-| 67 | **zieng2/wl (vless_lite.txt)** | `GitHub Bypass` | **1** | [zieng2](https://github.com/zieng2/wl) |
+| 67 | **zieng2/wl (vless_lite.txt)** | `GitHub Bypass` | 0 | [zieng2](https://github.com/zieng2/wl) |
 | 68 | **ssavnayt/AWCFG-CONFIG-LIST (Configs-all-country.txt)** | `GitHub Bypass` | 0 | [ssavnayt](https://github.com/ssavnayt/AWCFG-CONFIG-LIST) |
 | 69 | **ssavnayt/AWCFG-CONFIG-LIST (Configs-AUTO-ALT.txt)** | `GitHub Bypass` | 0 | [ssavnayt](https://github.com/ssavnayt/AWCFG-CONFIG-LIST) |
 | 70 | **ssavnayt/AWCFG-CONFIG-LIST (MAHSA-LEAK.txt)** | `GitHub Bypass` | 0 | [ssavnayt](https://github.com/ssavnayt/AWCFG-CONFIG-LIST) |
@@ -111,7 +111,7 @@
 | 84 | **HikaruApps/WhiteLattice (test-config-99Kz.txt)** | `GitHub Bypass` | 0 | [HikaruApps](https://github.com/HikaruApps/WhiteLattice) |
 | 85 | **HikaruApps/WhiteLattice (README (config.txt))** | `GitHub Bypass` | 0 | [HikaruApps](https://github.com/HikaruApps/WhiteLattice) |
 | 86 | **pyatovsergey0105-maker/Bingo-VPN (White_spiski)** | `GitHub БС` | 0 | [pyatovsergey0105-maker](https://github.com/pyatovsergey0105-maker/Bingo-VPN) |
-| 87 | **flaafix/AetrisVPN (AetrisVPN.txt)** | `GitHub Bypass` | 0 | [flaafix](https://github.com/flaafix/AetrisVPN) |
+| 87 | **flaafix/AetrisVPN (AetrisVPN.txt)** | `GitHub Bypass` | **2** | [flaafix](https://github.com/flaafix/AetrisVPN) |
 | 88 | **MrRabbitson/RabbitProxyZ-proxy-list (README (whitelists.txt))** | `GitHub БС` | 0 | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
 | 89 | **MrRabbitson/RabbitProxyZ-proxy-list (sub.txt)** | `GitHub Bypass` | 0 | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
 | 90 | **MrRabbitson/RabbitProxyZ-proxy-list (README (sub.txt))** | `GitHub Bypass` | 0 | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
@@ -125,25 +125,25 @@
 | 98 | **kfwle/KfWL (KfWLcheck.txt)** | `GitHub БС` | 0 | [kfwle](https://github.com/kfwle/KfWL) |
 | 99 | **SEKTANTTA/antibabkavpn (all.txt)** | `GitHub Bypass` | 0 | [SEKTANTTA](https://github.com/SEKTANTTA/antibabkavpn) |
 | 100 | **SEKTANTTA/antibabkavpn (ai.txt)** | `GitHub Bypass` | 0 | [SEKTANTTA](https://github.com/SEKTANTTA/antibabkavpn) |
-| 101 | **SEKTANTTA/antibabkavpn (regular.txt)** | `GitHub Bypass` | 0 | [SEKTANTTA](https://github.com/SEKTANTTA/antibabkavpn) |
+| 101 | **SEKTANTTA/antibabkavpn (regular.txt)** | `GitHub Bypass` | **1** | [SEKTANTTA](https://github.com/SEKTANTTA/antibabkavpn) |
 | 102 | **SEKTANTTA/antibabkavpn (ru_only.txt)** | `GitHub Bypass` | 0 | [SEKTANTTA](https://github.com/SEKTANTTA/antibabkavpn) |
-| 103 | **Diversan313/apex-parser (README (alive_plain_full.txt))** | `GitHub Bypass` | **30** | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 104 | **Diversan313/apex-parser (README (alive_plain_bs.txt))** | `GitHub Bypass` | **13** | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 103 | **Diversan313/apex-parser (README (alive_plain_full.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 104 | **Diversan313/apex-parser (README (alive_plain_bs.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 105 | **Diversan313/apex-parser (README (alive_full.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 106 | **Diversan313/apex-parser (README (alive_AI.txt))** | `GitHub Bypass` | **3** | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 107 | **Diversan313/apex-parser (README (alive_plain_full.txt))** | `GitHub Bypass` | **30** | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 108 | **Diversan313/apex-parser (README (alive_plain_bs.txt))** | `GitHub Bypass` | **13** | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 106 | **Diversan313/apex-parser (README (alive_AI.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 107 | **Diversan313/apex-parser (README (alive_plain_full.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 108 | **Diversan313/apex-parser (README (alive_plain_bs.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 109 | **Diversan313/apex-parser (README (alive_bl.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 110 | **Diversan313/apex-parser (README (alive_full.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 111 | **Diversan313/apex-parser (README (alive_plain_bl.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 112 | **Diversan313/apex-parser (README (alive_plain_AI.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 113 | **Diversan313/apex-parser (README (alive_plain_AI.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 114 | **Diversan313/apex-parser (README (alive_AI.txt))** | `GitHub Bypass` | **3** | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 114 | **Diversan313/apex-parser (README (alive_AI.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 115 | **Diversan313/apex-parser (README (alive_bs.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 116 | **LimeHi/LimeVPN (README (whitelist.txt))** | `GitHub БС` | 0 | [LimeHi](https://github.com/LimeHi/LimeVPN) |
 | 117 | **coloramamoe/vless-parser (README (ru-sni-best-vless.txt))** | `GitHub Bypass` | 0 | [coloramamoe](https://github.com/coloramamoe/vless-parser) |
 | 118 | **coloramamoe/vless-parser (README (full.txt))** | `GitHub Bypass` | 0 | [coloramamoe](https://github.com/coloramamoe/vless-parser) |
-| 119 | **VAL41K/bypass-rkn-blocks (README (all_valid_proxies.txt))** | `GitHub Bypass` | 0 | [VAL41K](https://github.com/VAL41K/bypass-rkn-blocks) |
+| 119 | **VAL41K/bypass-rkn-blocks (README (all_valid_proxies.txt))** | `GitHub Bypass` | **20** | [VAL41K](https://github.com/VAL41K/bypass-rkn-blocks) |
 | 120 | **VAL41K/bypass-rkn-blocks (README (BLACK_SS%2BAll_RUS.txt))** | `GitHub Bypass` | 0 | [VAL41K](https://github.com/VAL41K/bypass-rkn-blocks) |
 | 121 | **VAL41K/bypass-rkn-blocks (README (vless_universal.txt))** | `GitHub Bypass` | 0 | [VAL41K](https://github.com/VAL41K/bypass-rkn-blocks) |
 | 122 | **VAL41K/bypass-rkn-blocks (README (AetrisVPN.txt))** | `GitHub Bypass` | 0 | [VAL41K](https://github.com/VAL41K/bypass-rkn-blocks) |
@@ -156,7 +156,7 @@
 | 129 | **wlunlocker/vpn-configs (README (whitelist_all.txt))** | `GitHub БС` | 0 | [wlunlocker](https://github.com/wlunlocker/vpn-configs) |
 | 130 | **wlunlocker/vpn-configs (README (BLACK_VLESS_RUS_mobile.txt))** | `GitHub Bypass` | 0 | [wlunlocker](https://github.com/wlunlocker/vpn-configs) |
 | 131 | **FalerChannel/FalerChannel (README (configs))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
-| 132 | **FalerChannel/FalerChannel (README (whitelistkeys))** | `GitHub БС` | **1** | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
+| 132 | **FalerChannel/FalerChannel (README (whitelistkeys))** | `GitHub БС` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
 | 133 | **FalerChannel/FalerChannel (README (5Frid_Notorgamers))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
 | 134 | **FalerChannel/FalerChannel (README (3Wend_Notorgamers))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
 | 135 | **FalerChannel/FalerChannel (README (7Sand_Notorgamers))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
@@ -190,7 +190,7 @@
 | 163 | **AmazingCoderA/PypsCFG (README (WhiteFiltredHy2VlessTrojan.txt))** | `GitHub БС` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 164 | **AmazingCoderA/PypsCFG (README (merged_all.txt))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 165 | **AmazingCoderA/PypsCFG (README (BlackFiltredHy2VlessTrojan.txt))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
-| 166 | **AmazingCoderA/PypsCFG (README (BlackFiltredHy2VlessTrojan.b64))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
+| 166 | **AmazingCoderA/PypsCFG (README (BlackFiltredHy2VlessTrojan.b64))** | `GitHub Bypass` | **1** | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 167 | **AmazingCoderA/PypsCFG (README (BlackListChecked.txt))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 168 | **AmazingCoderA/PypsCFG (README (WhiteHy2Trojan.txt))** | `GitHub БС` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 169 | **AmazingCoderA/PypsCFG (README (LiteWhiteListChecked.txt))** | `GitHub БС` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
@@ -244,20 +244,20 @@
 | 217 | **Diversan313/apex-parser (README (alive_trojan.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 218 | **Diversan313/apex-parser (README (alive_hysteria2.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 219 | **Diversan313/apex-parser (README (alive_plain_CF.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 220 | **pie-with-jam/PulseProxy (README (vless))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
+| 220 | **pie-with-jam/PulseProxy (README (vless))** | `GitHub Bypass` | **1** | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 221 | **pie-with-jam/PulseProxy (README (vless.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 222 | **pie-with-jam/PulseProxy (README (all_configs.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 223 | **pie-with-jam/PulseProxy (README (mixed_iran.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
-| 224 | **pie-with-jam/PulseProxy (README (V2RAY_RAW.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
+| 224 | **pie-with-jam/PulseProxy (README (V2RAY_RAW.txt))** | `GitHub Bypass` | **1** | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 225 | **pie-with-jam/PulseProxy (README (merged.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 226 | **pie-with-jam/PulseProxy (README (Black%20Vless.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
-| 227 | **pie-with-jam/PulseProxy (README (mix-uri))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
+| 227 | **pie-with-jam/PulseProxy (README (mix-uri))** | `GitHub Bypass` | **1** | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 228 | **pie-with-jam/PulseProxy (README (sub.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 229 | **pie-with-jam/PulseProxy (README (sub))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 230 | **pie-with-jam/PulseProxy (README (V2.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 231 | **pie-with-jam/PulseProxy (README (mixed_iran.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 232 | **pie-with-jam/PulseProxy (README (vl.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
-| 233 | **pie-with-jam/PulseProxy (README (BLACK_FULL.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
+| 233 | **pie-with-jam/PulseProxy (README (BLACK_FULL.txt))** | `GitHub Bypass` | **1** | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 234 | **NiREvil/vless (README (Eternity))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 235 | **NiREvil/vless (README (mix))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 236 | **NiREvil/vless (README (Ss))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
@@ -293,7 +293,7 @@
 | 266 | **NiREvil/vless (README (Iran.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 267 | **NiREvil/vless (README (Sub3.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 268 | **NiREvil/vless (README (MY.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
-| 269 | **NiREvil/vless (README (US.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
+| 269 | **NiREvil/vless (README (US.txt))** | `GitHub Bypass` | **1** | [NiREvil](https://github.com/NiREvil/vless) |
 | 270 | **NiREvil/vless (README (vless_iran.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 271 | **NiREvil/vless (README (shadowsocks_base64.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 272 | **NiREvil/vless (README (vless.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
@@ -474,7 +474,7 @@
 | 447 | **ANT1VEN0M/Bunker-Auto-Engine (README (gold_b64.txt))** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
 | 448 | **ANT1VEN0M/Bunker-Auto-Engine (README (fast_b64.txt))** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
 | 449 | **ANT1VEN0M/Bunker-Auto-Engine (README (factory_b64.txt))** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
-| 450 | **ANT1VEN0M/Bunker-Auto-Engine (README (mix_b64.txt))** | `GitHub Bypass` | **1** | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 450 | **ANT1VEN0M/Bunker-Auto-Engine (README (mix_b64.txt))** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
 | 451 | **NiREvil/vless (README (Vietnam.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 452 | **NiREvil/vless (README (Luxembourg.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 453 | **NiREvil/vless (README (Taiwan.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
@@ -486,6 +486,22 @@
 | 459 | **NiREvil/vless (README (IQ.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 460 | **NiREvil/vless (README (vless.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 461 | **NiREvil/vless (README (?protocol=wireguard&ip=188.114.99.137&output=hiddify))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
+| 462 | **Diversan313/apex-parser (README (alive_vless.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 463 | **ANT1VEN0M/Bunker-Auto-Engine (sub/youtube_b64.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 464 | **ANT1VEN0M/Bunker-Auto-Engine (sub/warp_masque_b64.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 465 | **ANT1VEN0M/Bunker-Auto-Engine (sub/warp_masque.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 466 | **ANT1VEN0M/Bunker-Auto-Engine (sub/yt_b64.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 467 | **ANT1VEN0M/Bunker-Auto-Engine (sub/verified_keys.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 468 | **ANT1VEN0M/Bunker-Auto-Engine (sub/discord.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 469 | **ANT1VEN0M/Bunker-Auto-Engine (sub/tg.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 470 | **ANT1VEN0M/Bunker-Auto-Engine (README (youtube.txt))** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 471 | **ANT1VEN0M/Bunker-Auto-Engine (sub/game.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 472 | **ANT1VEN0M/Bunker-Auto-Engine (sub/verified_keys_b64.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 473 | **ANT1VEN0M/Bunker-Auto-Engine (sub/mix.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 474 | **ANT1VEN0M/Bunker-Auto-Engine (sub/yt.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 475 | **ANT1VEN0M/Bunker-Auto-Engine (sub/game_b64.txt)** | `GitHub Bypass` | 0 | [ANT1VEN0M](https://github.com/ANT1VEN0M/Bunker-Auto-Engine) |
+| 476 | **NiREvil/vless (README (GR.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
+| 477 | **NiREvil/vless (README (Indonesia.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 
 ### 📚 Репозитории белых списков:
 - [`escapingworm/russia-whitelist`](https://github.com/escapingworm/russia-whitelist) — База IP-диапазонов мобильных операторов РФ.
