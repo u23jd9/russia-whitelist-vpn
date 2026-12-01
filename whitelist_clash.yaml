@@ -1,6 +1,6 @@
 # ============================================================
 # DELETEYOURVPN - Verified Russian Whitelist & Bypass Proxies
-# Generated: 2026-12-01 14:02:40 UTC
+# Generated: 2026-12-01 15:59:11 UTC
 # Total Working Nodes: 50 (Tested with YouTube)
 # ============================================================
 port: 7890
@@ -25,51 +25,89 @@ dns:
     - https://1.1.1.1/dns-query
 
 proxies:
-  - name: "🇷🇺 [RKP (БС)] VLESS (hhilnutrflfrukmlno.fcloudservices.site) | YouTube 287ms"
+  - name: "🇷🇺 [VlessForU (БС)] VLESS (ldesyobzxw.ygqldoczpowt.bid) | YouTube 342ms"
     type: vless
-    server: 176.114.83.135
+    server: 50.7.221.236
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: tcp
-    tls: true
-    udp: true
-    servername: hhilnutrflfrukmlno.fcloudservices.site
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (171.22.183.158) | YouTube 287ms"
-    type: hysteria2
-    server: 171.22.183.158
-    port: 42848
-    password: "04920673-035c-410d-94e4-5b1469d3fb6f"
-    sni: 171.22.183.158
-    skip-cert-verify: true
-  - name: "🇷🇺 [Rjsxrd] VLESS (169.128.68.58) | YouTube 332ms"
-    type: vless
-    server: 169.128.68.58
-    port: 8443
-    uuid: "69df60c6-2982-4481-a5e0-f8ab460f19b4"
+    uuid: "b6acbb72-4d89-4a2f-bb02-ac998197b575"
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: 169.128.68.58
-  - name: "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 360ms"
+    servername: ldesyobzxw.ygqldoczpowt.bid
+  - name: "🇷🇺 [Aetris (БС)] VLESS (31b300t.nl18.h1clayd.click) | YouTube 359ms"
     type: vless
-    server: 176.114.83.133
+    server: 13.141.36.43
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 31b300t.nl18.h1clayd.click
+    reality-opts:
+      public-key: KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY
+      short-id: "6a9539c48b9dbf87"
+    client-fingerprint: edge
+  - name: "🇷🇺 [Aetris (БС)] VLESS (aszbk-ru-78dc.my-fade.cloud) | YouTube 365ms"
+    type: vless
+    server: 136.148.83.70
     port: 443
     uuid: "00000000-0000-0001-0000-000000000000"
     network: tcp
     tls: true
     udp: true
-    servername: dfleafaaejodeytqqe.fcloudservices.site
-  - name: "🇷🇺 [RKP (БС)] VLESS (de.dotameridian.com) | YouTube 419ms"
+    servername: aszbk-ru-78dc.my-fade.cloud
+  - name: "🇷🇺 [Aetris (БС)] VLESS (gpuger1.inboxlv.app) | YouTube 373ms"
     type: vless
-    server: 72.56.35.148
-    port: 9473
-    uuid: "aa8b8a41-9590-4241-9c6e-724e9ad0adb9"
+    server: 89.124.92.143
+    port: 443
+    uuid: "e3b4183a-a631-4afa-ba34-e092ed662b6c"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: gpuger1.inboxlv.app
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+    client-fingerprint: firefox
+  - name: "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 391ms"
+    type: vless
+    server: 213.165.35.216
+    port: 443
+    uuid: "0ceff163-6453-496d-8a9b-a4e1c2dc8221"
+    network: ws
+    tls: true
+    udp: true
+    servername: usersilver.comparecarprices.org
+  - name: "🇷🇺 [Aetris (БС)] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 411ms"
+    type: vless
+    server: 212.41.28.104
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: tcp
+    tls: true
+    udp: true
+    servername: akzvjfpucditncujua.fcloudservices.site
+  - name: "🇷🇺 [Aetris (БС)] VLESS (ybihyeyqnhgremzvnh.fcloudservices.site) | YouTube 428ms"
+    type: vless
+    server: 176.114.83.142
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: tcp
+    tls: true
+    udp: true
+    servername: ybihyeyqnhgremzvnh.fcloudservices.site
+  - name: "🇷🇺 [RKP (БС)] VLESS (v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com) | YouTube 440ms"
+    type: vless
+    server: 201.24.124.136
+    port: 443
+    uuid: "3063693b-8288-4c97-afd7-46e7de08082c"
     network: grpc
     tls: true
     udp: true
-    servername: de.dotameridian.com
-  - name: "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 421ms"
+    servername: v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com
+  - name: "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 456ms"
     type: vless
     server: 188.130.233.148
     port: 8501
@@ -79,44 +117,20 @@ proxies:
     udp: true
     flow: xtls-rprx-vision
     servername: satube.karzino-connected.com
-  - name: "🇷🇺 [RKP (БС)] VLESS (se1.stich.my) | YouTube 424ms"
+  - name: "🇷🇺 [RKP (БС)] VLESS (db55a1t.ch3.h1clayd.click) | YouTube 476ms"
     type: vless
-    server: 82.202.139.118
+    server: 89.169.55.228
     port: 443
-    uuid: "6702b0a2-801f-4777-a5b1-024c87e151d1"
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
     network: tcp
     tls: true
     udp: true
-    flow: xtls-rprx-vision
-    servername: se1.stich.my
+    servername: db55a1t.ch3.h1clayd.click
     reality-opts:
-      public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-      short-id: "305321c34191f1f3"
+      public-key: ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs
+      short-id: "ae8143e4b336a2cf"
     client-fingerprint: firefox
-  - name: "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 463ms"
-    type: vless
-    server: 31.184.219.19
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: tcp
-    tls: true
-    udp: true
-    servername: vmyjfvigssadxspypl.fcloudservices.site
-  - name: "🇷🇺 [RKP (БС)] VLESS (pl1.stich.my) | YouTube 502ms"
-    type: vless
-    server: 45.151.30.201
-    port: 443
-    uuid: "f02406d4-d795-4366-9799-c8186d6c026e"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: pl1.stich.my
-    reality-opts:
-      public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-      short-id: "305321c34191f1f3"
-    client-fingerprint: firefox
-  - name: "🇷🇺 [VlessForU (БС)] VLESS (dualarrow.net) | YouTube 508ms"
+  - name: "🇷🇺 [VlessForU (БС)] VLESS (dualarrow.net) | YouTube 567ms"
     type: vless
     server: 78.159.250.83
     port: 443
@@ -126,7 +140,7 @@ proxies:
     udp: true
     flow: xtls-rprx-vision
     servername: dualarrow.net
-  - name: "🇷🇺 [RKP (БС)] VLESS (qmhqtjkrnwqriwdqek.fcloudservices.site) | YouTube 615ms"
+  - name: "🇷🇺 [RKP (БС)] VLESS (qmhqtjkrnwqriwdqek.fcloudservices.site) | YouTube 630ms"
     type: vless
     server: 176.114.83.136
     port: 443
@@ -135,42 +149,14 @@ proxies:
     tls: true
     udp: true
     servername: qmhqtjkrnwqriwdqek.fcloudservices.site
-  - name: "🇷🇺 [RKP (БС)] HYSTERIA2 (kz1.my-cdn.org) | YouTube 623ms"
+  - name: "🇷🇺 [RKP (БС)] HYSTERIA2 (kz1.my-cdn.org) | YouTube 660ms"
     type: hysteria2
     server: 94.198.220.229
     port: 443
     password: "b71c9fb5-fcdd-427e-816a-15dd2e511829"
     sni: kz1.my-cdn.org
     skip-cert-verify: true
-  - name: "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 623ms"
-    type: vless
-    server: 213.165.35.216
-    port: 443
-    uuid: "9c9be9e0-abb5-4386-a989-c05fc54d616e"
-    network: ws
-    tls: true
-    udp: true
-    servername: usersilver.comparecarprices.org
-  - name: "🇷🇺 [Rjsxrd] VLESS (usr-6b09ce88-api-v3.alcors.net) | YouTube 632ms"
-    type: vless
-    server: 165.231.157.187
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: usr-6b09ce88-api-v3.alcors.net
-  - name: "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 736ms"
-    type: vless
-    server: 213.165.35.216
-    port: 443
-    uuid: "0ceff163-6453-496d-8a9b-a4e1c2dc8221"
-    network: ws
-    tls: true
-    udp: true
-    servername: usersilver.comparecarprices.org
-  - name: "🇷🇺 [Aetris (БС)] VLESS (mother-earth.fyi) | YouTube 742ms"
+  - name: "🇷🇺 [Aetris (БС)] VLESS (mother-earth.fyi) | YouTube 729ms"
     type: vless
     server: edge.bookmai.com
     port: 443
@@ -183,124 +169,54 @@ proxies:
     reality-opts:
       public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
     client-fingerprint: ios
-  - name: "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 833ms"
+  - name: "🇷🇺 [RKP (БС)] VLESS (8d3887t.nl27.h1clayd.shop) | YouTube 876ms"
     type: vless
-    server: hiccuped-tacos.sports-streams.org
+    server: 45.133.149.217
     port: 443
-    uuid: "06a24322-08de-4592-abb1-58feeb3c17e7"
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
     network: tcp
     tls: true
     udp: true
-    flow: xtls-rprx-vision
-    servername: rss.worldoftanks.asia
+    servername: 8d3887t.nl27.h1clayd.shop
     reality-opts:
-      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (www.worldoftanks.com) | YouTube 838ms"
-    type: vless
-    server: caudal-reason.freevideochats.org
-    port: 443
-    uuid: "03d57df7-d126-462a-8776-070a900cd1b0"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.worldoftanks.com
-    reality-opts:
-      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    client-fingerprint: edge
-  - name: "🇷🇺 [HardVPN] VLESS (gofuture.games) | YouTube 849ms"
-    type: vless
-    server: caudal-reason.freevideochats.org
-    port: 443
-    uuid: "2f022658-d37b-40ed-bf63-34a33843a06b"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: gofuture.games
-    reality-opts:
-      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    client-fingerprint: safari
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com) | YouTube 919ms"
-    type: hysteria2
-    server: 14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com
-    port: 443
-    password: "61c4be90-6235-11ec-a8bf-f23c91cfbbc9"
-    sni: 14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com) | YouTube 934ms"
-    type: hysteria2
-    server: 4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com
-    port: 443
-    password: "f7d95364-607b-11ee-93af-f23c91369f2d"
-    sni: 4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [Rjsxrd] HYSTERIA2 (497b711e-tpneo0-tzkd63-1jr1u.hk3.hyhuawei.com) | YouTube 947ms"
-    type: hysteria2
-    server: 497b711e-tpneo0-tzkd63-1jr1u.hk3.hyhuawei.com
-    port: 443
-    password: "2c01eae6-0b6a-11ee-a058-f23c91369f2d"
-    sni: 497b711e-tpneo0-tzkd63-1jr1u.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 959ms"
-    type: vless
-    server: hiccuped-tacos.sports-streams.org
-    port: 443
-    uuid: "6d30952e-e4f8-4e87-b66b-eecc9c90d2fd"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: rss.worldoftanks.asia
-    reality-opts:
-      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    client-fingerprint: edge
-  - name: "🇷🇺 [Rjsxrd] VLESS (adheres-scruple.quick-cdn.net) | YouTube 960ms"
-    type: vless
-    server: adheres-scruple.quick-cdn.net
-    port: 443
-    uuid: "b2aa6d03-4d3e-478d-98aa-2447f09d4cb1"
-    network: ws
-    tls: true
-    udp: true
-    servername: adheres-scruple.quick-cdn.net
-  - name: "🇷🇺 [RKP (БС)] VLESS (21fe89t.de19.h1clayd.click) | YouTube 971ms"
-    type: vless
-    server: 89.169.52.71
-    port: 443
-    uuid: "c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f"
-    network: tcp
-    tls: true
-    udp: true
-    servername: 21fe89t.de19.h1clayd.click
-    reality-opts:
-      public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-      short-id: "e8ad90b7cad2ed75"
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: "3c32e1d148f1b29c"
     client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] VLESS (ghosts-spasm.quick-cdn.net) | YouTube 1023ms"
+  - name: "🇷🇺 [VlessForU (БС)] VLESS (58b7c9g.nl12.h1clayd.click) | YouTube 1075ms"
     type: vless
-    server: ghosts-spasm.quick-cdn.net
+    server: 58b7c9g.nl12.h1clayd.click
     port: 443
-    uuid: "35c9c797-cc6c-42b0-8120-4d29999c51d0"
-    network: ws
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: grpc
     tls: true
     udp: true
-    servername: ghosts-spasm.quick-cdn.net
-  - name: "🇷🇺 [HardVPN] VLESS (smyk.com) | YouTube 1120ms"
+    servername: 58b7c9g.nl12.h1clayd.click
+    reality-opts:
+      public-key: p-uqnzurdQ-GXtyoA96HCScLtnCllJnNzlFB2BHjunY
+      short-id: "2529e7ac19bf2f65"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [Aetris (БС)] VLESS (f309e0t.fi24.h1clayd.shop) | YouTube 1131ms"
     type: vless
-    server: 176.126.122.236
+    server: 45.92.143.2
     port: 443
-    uuid: "d414b51d-6ecb-4d38-88fe-eff7af945e9c"
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: smyk.com
+    servername: f309e0t.fi24.h1clayd.shop
     reality-opts:
-      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    client-fingerprint: firefox
-  - name: "🇷🇺 [HardVPN] VLESS (game.worldoftanks.eu) | YouTube 1254ms"
+      public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
+      short-id: "6fddab1e1e358290"
+    client-fingerprint: edge
+  - name: "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 1305ms"
+    type: hysteria2
+    server: 5.59.206.76
+    port: 8445
+    password: "58cdc3b0-6ea8-4995-9329-6b93919b6d7d"
+    sni: edge-ru8.dataload-cdn.ru
+    skip-cert-verify: true
+  - name: "🇷🇺 [HardVPN] VLESS (game.worldoftanks.eu) | YouTube 1390ms"
     type: vless
     server: brooded-plod.sports-streams.org
     port: 443
@@ -313,102 +229,85 @@ proxies:
     reality-opts:
       public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
     client-fingerprint: edge
-  - name: "🇷🇺 [RKP (БС)] VLESS (dl.google.com) | YouTube 1334ms"
+  - name: "🇷🇺 [HardVPN] VLESS (lockheart.info) | YouTube 1419ms"
     type: vless
-    server: 72.56.249.30
-    port: 9872
-    uuid: "e460e7b2-a146-4468-87ed-52510b2caae6"
-    network: grpc
-    tls: true
-    udp: true
-    servername: dl.google.com
-    reality-opts:
-      public-key: sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc
-      short-id: "aabbccdd"
-    client-fingerprint: qq
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com) | YouTube 1405ms"
-    type: hysteria2
-    server: 8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com
+    server: caudal-reason.freevideochats.org
     port: 443
-    password: "d6e1207c-f41a-11ef-9495-f23c91cfbbc9"
-    sni: 8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com) | YouTube 1858ms"
-    type: hysteria2
-    server: 2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com
-    port: 443
-    password: "d6abdbda-fe9d-11ec-bb74-f23c9164ca5d"
-    sni: 2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [Rjsxrd] HYSTERIA2 (31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com) | YouTube 1897ms"
-    type: hysteria2
-    server: 31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com
-    port: 443
-    password: "a2313fba-74a6-11ed-a8bf-f23c91cfbbc9"
-    sni: 31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com) | YouTube 1933ms"
-    type: hysteria2
-    server: 3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com
-    port: 443
-    password: "367e233c-2f54-11ee-9ae1-f23c9164ca5d"
-    sni: 3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com) | YouTube 2049ms"
-    type: hysteria2
-    server: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-    port: 443
-    password: "a18ef18e-293a-11ef-b76e-f23c91cfbbc9"
-    sni: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [Rjsxrd] VLESS (gpuger1.inboxlv.app) | YouTube 2061ms"
-    type: vless
-    server: gpuger1.inboxlv.app
-    port: 443
-    uuid: "e3b4183a-a631-4afa-ba34-e092ed662b6c"
+    uuid: "51a12d4d-dfcd-4b87-bb55-68e0e629dd48"
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: gpuger1.inboxlv.app
-    reality-opts:
-      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-    client-fingerprint: edge
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (hysteria2.local) | YouTube 2110ms"
-    type: hysteria2
-    server: 47.89.232.46
-    port: 8443
-    password: "4afd4e1b1b0edd429b10d800a1cf64a7"
-    sni: hysteria2.local
-    skip-cert-verify: true
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (w2y31bt.codyone.ru) | YouTube 2260ms"
-    type: hysteria2
-    server: w2y31bt.codyone.ru
-    port: 443
-    password: "89a4df1a-9b59-42e9-8dea-f859b0161d29"
-    sni: w2y31bt.codyone.ru
-    skip-cert-verify: true
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com) | YouTube 2319ms"
-    type: hysteria2
-    server: 610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com
-    port: 443
-    password: "fcd39788-ca23-11ed-86e2-f23c913c8d2b"
-    sni: 610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [Rjsxrd] VLESS (www.worldoftanks.eu) | YouTube 2393ms"
-    type: vless
-    server: 87.120.252.67
-    port: 443
-    uuid: "ab943ffd-f0e6-4039-936c-dc8ad23d01f6"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.worldoftanks.eu
+    servername: lockheart.info
     reality-opts:
       public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: edge
+  - name: "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 1423ms"
+    type: vless
+    server: 176.114.83.133
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: tcp
+    tls: true
+    udp: true
+    servername: dfleafaaejodeytqqe.fcloudservices.site
+  - name: "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 1564ms"
+    type: vless
+    server: 31.184.219.19
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: tcp
+    tls: true
+    udp: true
+    servername: vmyjfvigssadxspypl.fcloudservices.site
+  - name: "🇷🇺 [HardVPN] VLESS (gofuture.games) | YouTube 1597ms"
+    type: vless
+    server: caudal-reason.freevideochats.org
+    port: 443
+    uuid: "2f022658-d37b-40ed-bf63-34a33843a06b"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: gofuture.games
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: edge
+  - name: "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 1614ms"
+    type: hysteria2
+    server: 5.59.206.76
+    port: 8446
+    password: "58cdc3b0-6ea8-4995-9329-6b93919b6d7d"
+    sni: edge-ru8.dataload-cdn.ru
+    skip-cert-verify: true
+  - name: "🇷🇺 [Rjsxrd] VLESS (www.worldoftanks.asia) | YouTube 2132ms"
+    type: vless
+    server: caudal-reason.freevideochats.org
+    port: 443
+    uuid: "c9e3bc08-bf22-4959-af5e-0eda7c41afcb"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.worldoftanks.asia
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2136ms"
+    type: vless
+    server: 45.15.179.54
+    port: 443
+    uuid: "cc7e05d4-33de-4fc5-862b-391484e5ae28"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 8e6bb6t.lt4.h1clayd.click
+    reality-opts:
+      public-key: fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho
+      short-id: "9c145a27121cb35b"
     client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] VLESS (worldoftanks.eu) | YouTube 2398ms"
+  - name: "🇷🇺 [Rjsxrd] VLESS (worldoftanks.eu) | YouTube 2165ms"
     type: vless
     server: caudal-reason.freevideochats.org
     port: 443
@@ -421,9 +320,76 @@ proxies:
     reality-opts:
       public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
     client-fingerprint: chrome
-  - name: "🇷🇺 [Rjsxrd] VLESS (liggo.love) | YouTube 2659ms"
+  - name: "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.eu) | YouTube 2253ms"
     type: vless
-    server: 176.126.122.236
+    server: brooded-plod.sports-streams.org
+    port: 443
+    uuid: "5a8f34b3-42ff-4530-96d6-803cefb980db"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: rss.worldoftanks.eu
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: edge
+  - name: "🇷🇺 [RKP (БС)] VLESS (kz1.stich.my) | YouTube 2550ms"
+    type: vless
+    server: 82.202.139.118
+    port: 443
+    uuid: "6db92821-d309-479c-ab6c-fc55ab43261e"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: kz1.stich.my
+    reality-opts:
+      public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
+      short-id: "305321c34191f1f3"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [VlessForU (БС)] VLESS (f3bca5t.se5.h1clayd.shop) | YouTube 2671ms"
+    type: vless
+    server: f3bca5t.se5.h1clayd.shop
+    port: 443
+    uuid: "89424034-d8de-4173-98b6-ef0a85b8c98f"
+    network: tcp
+    tls: true
+    udp: true
+    servername: f3bca5t.se5.h1clayd.shop
+    reality-opts:
+      public-key: -3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo
+      short-id: "7a1d77c38b46e553"
+    client-fingerprint: safari
+  - name: "🇷🇺 [RKP (БС)] VLESS (f2b773t.nl12.h1clayd.click) | YouTube 2682ms"
+    type: vless
+    server: 79.137.207.36
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: f2b773t.nl12.h1clayd.click
+    reality-opts:
+      public-key: SB5NkiJAVAUvgtYdPgv9OyrPay4EJqxhCYZxHK8pBwQ
+      short-id: "b1174b48b937c151"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (www.worldoftanks.com) | YouTube 2704ms"
+    type: vless
+    server: caudal-reason.freevideochats.org
+    port: 443
+    uuid: "03d57df7-d126-462a-8776-070a900cd1b0"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.worldoftanks.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: edge
+  - name: "🇷🇺 [VlessForU (БС)] VLESS (liggo.love) | YouTube 2729ms"
+    type: vless
+    server: hiccuped-tacos.sports-streams.org
     port: 443
     uuid: "11b8d1a3-d3f3-48b9-bdf2-fef490069bea"
     network: tcp
@@ -433,15 +399,21 @@ proxies:
     servername: liggo.love
     reality-opts:
       public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    client-fingerprint: firefox
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com) | YouTube 2698ms"
-    type: hysteria2
-    server: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
+    client-fingerprint: chrome
+  - name: "🇷🇺 [VlessForU (БС)] VLESS (game.worldoftanks.eu) | YouTube 2736ms"
+    type: vless
+    server: 87.120.106.21
     port: 443
-    password: "af7ddbb2-3567-11ec-bd7c-f23c913c8d2b"
-    sni: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2879ms"
+    uuid: "d6f3c252-a2b2-4b31-a94f-d91a2652f026"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: game.worldoftanks.eu
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2742ms"
     type: vless
     server: 8e6bb6t.lt4.h1clayd.click
     port: 443
@@ -455,37 +427,124 @@ proxies:
       public-key: fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho
       short-id: "9c145a27121cb35b"
     client-fingerprint: firefox
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com) | YouTube 3058ms"
-    type: hysteria2
-    server: 3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com
-    port: 443
-    password: "44e76f8c-7362-11ec-bb74-f23c9164ca5d"
-    sni: 3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com
-    skip-cert-verify: true
-  - name: "🇷🇺 [RKP (БС)] VLESS (knrkqomrwmgogjuzpp.fcloudservices.site) | YouTube 3345ms"
+  - name: "🇷🇺 [HardVPN] VLESS (www.worldoftanks.eu) | YouTube 2817ms"
     type: vless
-    server: 37.48.253.188
+    server: 87.120.252.67
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
+    uuid: "ab943ffd-f0e6-4039-936c-dc8ad23d01f6"
     network: tcp
     tls: true
     udp: true
-    servername: knrkqomrwmgogjuzpp.fcloudservices.site
-  - name: "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 3484ms"
-    type: hysteria2
-    server: 5.59.206.76
-    port: 8446
-    password: "58cdc3b0-6ea8-4995-9329-6b93919b6d7d"
-    sni: edge-ru8.dataload-cdn.ru
-    skip-cert-verify: true
-  - name: "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 3676ms"
-    type: hysteria2
-    server: 5.59.206.76
-    port: 8445
-    password: "58cdc3b0-6ea8-4995-9329-6b93919b6d7d"
-    sni: edge-ru8.dataload-cdn.ru
-    skip-cert-verify: true
-  - name: "🇷🇺 [RKP (БС)] VLESS (genconsult.cc) | YouTube 5858ms"
+    flow: xtls-rprx-vision
+    servername: www.worldoftanks.eu
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (liggo.love) | YouTube 2913ms"
+    type: vless
+    server: caudal-reason.freevideochats.org
+    port: 443
+    uuid: "7bc17f77-2ae7-4a53-822c-5f83a0bba49e"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: liggo.love
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: chrome
+  - name: "🇷🇺 [RKP (БС)] VLESS (58b7c9g.nl27.h1clayd.shop) | YouTube 2945ms"
+    type: vless
+    server: 45.133.149.217
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: grpc
+    tls: true
+    udp: true
+    servername: 58b7c9g.nl27.h1clayd.shop
+    reality-opts:
+      public-key: p-uqnzurdQ-GXtyoA96HCScLtnCllJnNzlFB2BHjunY
+      short-id: "2529e7ac19bf2f65"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 3036ms"
+    type: vless
+    server: hiccuped-tacos.sports-streams.org
+    port: 443
+    uuid: "06a24322-08de-4592-abb1-58feeb3c17e7"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: rss.worldoftanks.asia
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: chrome
+  - name: "🇷🇺 [Aetris (БС)] VLESS (ac08d6g.nl12.h1clayd.click) | YouTube 3240ms"
+    type: vless
+    server: ac08d6g.nl12.h1clayd.click
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: grpc
+    tls: true
+    udp: true
+    servername: ac08d6g.nl12.h1clayd.click
+    reality-opts:
+      public-key: kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ
+      short-id: "203d76e52ac3e4d8"
+    client-fingerprint: edge
+  - name: "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 3397ms"
+    type: vless
+    server: hiccuped-tacos.sports-streams.org
+    port: 443
+    uuid: "6d30952e-e4f8-4e87-b66b-eecc9c90d2fd"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: rss.worldoftanks.asia
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: edge
+  - name: "🇷🇺 [VlessForU (БС)] VLESS (3501c7g.nl22.h1clayd.shop) | YouTube 3440ms"
+    type: vless
+    server: 3501c7g.nl22.h1clayd.shop
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: grpc
+    tls: true
+    udp: true
+    servername: 3501c7g.nl22.h1clayd.shop
+    reality-opts:
+      public-key: TwDpt_IUMa1QNFR89rBJq9Ky90fY856EH5pjVVpAgCk
+      short-id: "ba21e90c0b8bd155"
+    client-fingerprint: edge
+  - name: "🇷🇺 [HardVPN] VLESS (smyk.com) | YouTube 4161ms"
+    type: vless
+    server: 176.126.122.236
+    port: 443
+    uuid: "d414b51d-6ecb-4d38-88fe-eff7af945e9c"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: smyk.com
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (liggo.love) | YouTube 4174ms"
+    type: vless
+    server: 176.126.122.236
+    port: 443
+    uuid: "11b8d1a3-d3f3-48b9-bdf2-fef490069bea"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: liggo.love
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    client-fingerprint: firefox
+  - name: "🇷🇺 [RKP (БС)] VLESS (genconsult.cc) | YouTube 4188ms"
     type: vless
     server: 94.139.255.172
     port: 443
@@ -494,20 +553,59 @@ proxies:
     tls: true
     udp: true
     servername: genconsult.cc
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com) | YouTube 5904ms"
+  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 4192ms"
     type: hysteria2
-    server: 63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com
-    port: 443
-    password: "e3fdbd22-8c17-11ee-ace4-f23c913c8d2b"
-    sni: 63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com
+    server: edge-ru8.dataload-cdn.ru
+    port: 8446
+    password: "58cdc3b0-6ea8-4995-9329-6b93919b6d7d"
+    sni: edge-ru8.dataload-cdn.ru
     skip-cert-verify: true
-  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com) | YouTube 6739ms"
+  - name: "🇷🇺 [VlessForU (БС)] HYSTERIA2 (hysteria2.local) | YouTube 4915ms"
     type: hysteria2
-    server: 52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com
-    port: 443
-    password: "af7ddbb2-3567-11ec-bd7c-f23c913c8d2b"
-    sni: 52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com
+    server: 47.89.232.46
+    port: 8443
+    password: "4afd4e1b1b0edd429b10d800a1cf64a7"
+    sni: hysteria2.local
     skip-cert-verify: true
+  - name: "🇷🇺 [VlessForU (БС)] VLESS (7f75edt.us17.h1clayd.shop) | YouTube 4937ms"
+    type: vless
+    server: 7f75edt.us17.h1clayd.shop
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 7f75edt.us17.h1clayd.shop
+    reality-opts:
+      public-key: gKmZ0d4Hpns-nLEZVkSEWU-Y0i8WNZk-MyuKr6LVFDM
+      short-id: "9b69e60965080533"
+    client-fingerprint: ios
+  - name: "🇷🇺 [RKP (БС)] VLESS (dl.google.com) | YouTube 5559ms"
+    type: vless
+    server: 72.56.249.30
+    port: 9872
+    uuid: "e460e7b2-a146-4468-87ed-52510b2caae6"
+    network: grpc
+    tls: true
+    udp: true
+    servername: dl.google.com
+    reality-opts:
+      public-key: sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc
+      short-id: "aabbccdd"
+    client-fingerprint: qq
+  - name: "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 6638ms"
+    type: vless
+    server: 147.45.141.132
+    port: 8881
+    uuid: "e460e7b2-a146-4468-87ed-52510b2caae6"
+    network: grpc
+    tls: true
+    udp: true
+    servername: dl.google.com
+    reality-opts:
+      public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+      short-id: "aa"
+    client-fingerprint: qq
 
 proxy-groups:
   - name: 🛡️ Белые Списки (Выбор)
@@ -517,56 +615,56 @@ proxy-groups:
       - 🇷🇺 Только Белые Списки (БС)
       - 🛡️ Fallback
       - DIRECT
-      - "🇷🇺 [RKP (БС)] VLESS (hhilnutrflfrukmlno.fcloudservices.site) | YouTube 287ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (171.22.183.158) | YouTube 287ms"
-      - "🇷🇺 [Rjsxrd] VLESS (169.128.68.58) | YouTube 332ms"
-      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 360ms"
-      - "🇷🇺 [RKP (БС)] VLESS (de.dotameridian.com) | YouTube 419ms"
-      - "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 421ms"
-      - "🇷🇺 [RKP (БС)] VLESS (se1.stich.my) | YouTube 424ms"
-      - "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 463ms"
-      - "🇷🇺 [RKP (БС)] VLESS (pl1.stich.my) | YouTube 502ms"
-      - "🇷🇺 [VlessForU (БС)] VLESS (dualarrow.net) | YouTube 508ms"
-      - "🇷🇺 [RKP (БС)] VLESS (qmhqtjkrnwqriwdqek.fcloudservices.site) | YouTube 615ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (kz1.my-cdn.org) | YouTube 623ms"
-      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 623ms"
-      - "🇷🇺 [Rjsxrd] VLESS (usr-6b09ce88-api-v3.alcors.net) | YouTube 632ms"
-      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 736ms"
-      - "🇷🇺 [Aetris (БС)] VLESS (mother-earth.fyi) | YouTube 742ms"
-      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 833ms"
-      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.com) | YouTube 838ms"
-      - "🇷🇺 [HardVPN] VLESS (gofuture.games) | YouTube 849ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com) | YouTube 919ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com) | YouTube 934ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (497b711e-tpneo0-tzkd63-1jr1u.hk3.hyhuawei.com) | YouTube 947ms"
-      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 959ms"
-      - "🇷🇺 [Rjsxrd] VLESS (adheres-scruple.quick-cdn.net) | YouTube 960ms"
-      - "🇷🇺 [RKP (БС)] VLESS (21fe89t.de19.h1clayd.click) | YouTube 971ms"
-      - "🇷🇺 [Rjsxrd] VLESS (ghosts-spasm.quick-cdn.net) | YouTube 1023ms"
-      - "🇷🇺 [HardVPN] VLESS (smyk.com) | YouTube 1120ms"
-      - "🇷🇺 [HardVPN] VLESS (game.worldoftanks.eu) | YouTube 1254ms"
-      - "🇷🇺 [RKP (БС)] VLESS (dl.google.com) | YouTube 1334ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com) | YouTube 1405ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com) | YouTube 1858ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com) | YouTube 1897ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com) | YouTube 1933ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com) | YouTube 2049ms"
-      - "🇷🇺 [Rjsxrd] VLESS (gpuger1.inboxlv.app) | YouTube 2061ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (hysteria2.local) | YouTube 2110ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (w2y31bt.codyone.ru) | YouTube 2260ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com) | YouTube 2319ms"
-      - "🇷🇺 [Rjsxrd] VLESS (www.worldoftanks.eu) | YouTube 2393ms"
-      - "🇷🇺 [Rjsxrd] VLESS (worldoftanks.eu) | YouTube 2398ms"
-      - "🇷🇺 [Rjsxrd] VLESS (liggo.love) | YouTube 2659ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com) | YouTube 2698ms"
-      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2879ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com) | YouTube 3058ms"
-      - "🇷🇺 [RKP (БС)] VLESS (knrkqomrwmgogjuzpp.fcloudservices.site) | YouTube 3345ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 3484ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 3676ms"
-      - "🇷🇺 [RKP (БС)] VLESS (genconsult.cc) | YouTube 5858ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com) | YouTube 5904ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com) | YouTube 6739ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (ldesyobzxw.ygqldoczpowt.bid) | YouTube 342ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (31b300t.nl18.h1clayd.click) | YouTube 359ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (aszbk-ru-78dc.my-fade.cloud) | YouTube 365ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (gpuger1.inboxlv.app) | YouTube 373ms"
+      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 391ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 411ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (ybihyeyqnhgremzvnh.fcloudservices.site) | YouTube 428ms"
+      - "🇷🇺 [RKP (БС)] VLESS (v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com) | YouTube 440ms"
+      - "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 456ms"
+      - "🇷🇺 [RKP (БС)] VLESS (db55a1t.ch3.h1clayd.click) | YouTube 476ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (dualarrow.net) | YouTube 567ms"
+      - "🇷🇺 [RKP (БС)] VLESS (qmhqtjkrnwqriwdqek.fcloudservices.site) | YouTube 630ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (kz1.my-cdn.org) | YouTube 660ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (mother-earth.fyi) | YouTube 729ms"
+      - "🇷🇺 [RKP (БС)] VLESS (8d3887t.nl27.h1clayd.shop) | YouTube 876ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (58b7c9g.nl12.h1clayd.click) | YouTube 1075ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (f309e0t.fi24.h1clayd.shop) | YouTube 1131ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 1305ms"
+      - "🇷🇺 [HardVPN] VLESS (game.worldoftanks.eu) | YouTube 1390ms"
+      - "🇷🇺 [HardVPN] VLESS (lockheart.info) | YouTube 1419ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 1423ms"
+      - "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 1564ms"
+      - "🇷🇺 [HardVPN] VLESS (gofuture.games) | YouTube 1597ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 1614ms"
+      - "🇷🇺 [Rjsxrd] VLESS (www.worldoftanks.asia) | YouTube 2132ms"
+      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2136ms"
+      - "🇷🇺 [Rjsxrd] VLESS (worldoftanks.eu) | YouTube 2165ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.eu) | YouTube 2253ms"
+      - "🇷🇺 [RKP (БС)] VLESS (kz1.stich.my) | YouTube 2550ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (f3bca5t.se5.h1clayd.shop) | YouTube 2671ms"
+      - "🇷🇺 [RKP (БС)] VLESS (f2b773t.nl12.h1clayd.click) | YouTube 2682ms"
+      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.com) | YouTube 2704ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (liggo.love) | YouTube 2729ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (game.worldoftanks.eu) | YouTube 2736ms"
+      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2742ms"
+      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.eu) | YouTube 2817ms"
+      - "🇷🇺 [HardVPN] VLESS (liggo.love) | YouTube 2913ms"
+      - "🇷🇺 [RKP (БС)] VLESS (58b7c9g.nl27.h1clayd.shop) | YouTube 2945ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 3036ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (ac08d6g.nl12.h1clayd.click) | YouTube 3240ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 3397ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (3501c7g.nl22.h1clayd.shop) | YouTube 3440ms"
+      - "🇷🇺 [HardVPN] VLESS (smyk.com) | YouTube 4161ms"
+      - "🇷🇺 [HardVPN] VLESS (liggo.love) | YouTube 4174ms"
+      - "🇷🇺 [RKP (БС)] VLESS (genconsult.cc) | YouTube 4188ms"
+      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 4192ms"
+      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (hysteria2.local) | YouTube 4915ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (7f75edt.us17.h1clayd.shop) | YouTube 4937ms"
+      - "🇷🇺 [RKP (БС)] VLESS (dl.google.com) | YouTube 5559ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 6638ms"
 
   - name: ⚡ Самый быстрый (URL-Test)
     type: url-test
@@ -574,56 +672,56 @@ proxy-groups:
     interval: 180
     tolerance: 50
     proxies:
-      - "🇷🇺 [RKP (БС)] VLESS (hhilnutrflfrukmlno.fcloudservices.site) | YouTube 287ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (171.22.183.158) | YouTube 287ms"
-      - "🇷🇺 [Rjsxrd] VLESS (169.128.68.58) | YouTube 332ms"
-      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 360ms"
-      - "🇷🇺 [RKP (БС)] VLESS (de.dotameridian.com) | YouTube 419ms"
-      - "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 421ms"
-      - "🇷🇺 [RKP (БС)] VLESS (se1.stich.my) | YouTube 424ms"
-      - "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 463ms"
-      - "🇷🇺 [RKP (БС)] VLESS (pl1.stich.my) | YouTube 502ms"
-      - "🇷🇺 [VlessForU (БС)] VLESS (dualarrow.net) | YouTube 508ms"
-      - "🇷🇺 [RKP (БС)] VLESS (qmhqtjkrnwqriwdqek.fcloudservices.site) | YouTube 615ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (kz1.my-cdn.org) | YouTube 623ms"
-      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 623ms"
-      - "🇷🇺 [Rjsxrd] VLESS (usr-6b09ce88-api-v3.alcors.net) | YouTube 632ms"
-      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 736ms"
-      - "🇷🇺 [Aetris (БС)] VLESS (mother-earth.fyi) | YouTube 742ms"
-      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 833ms"
-      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.com) | YouTube 838ms"
-      - "🇷🇺 [HardVPN] VLESS (gofuture.games) | YouTube 849ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com) | YouTube 919ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com) | YouTube 934ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (497b711e-tpneo0-tzkd63-1jr1u.hk3.hyhuawei.com) | YouTube 947ms"
-      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 959ms"
-      - "🇷🇺 [Rjsxrd] VLESS (adheres-scruple.quick-cdn.net) | YouTube 960ms"
-      - "🇷🇺 [RKP (БС)] VLESS (21fe89t.de19.h1clayd.click) | YouTube 971ms"
-      - "🇷🇺 [Rjsxrd] VLESS (ghosts-spasm.quick-cdn.net) | YouTube 1023ms"
-      - "🇷🇺 [HardVPN] VLESS (smyk.com) | YouTube 1120ms"
-      - "🇷🇺 [HardVPN] VLESS (game.worldoftanks.eu) | YouTube 1254ms"
-      - "🇷🇺 [RKP (БС)] VLESS (dl.google.com) | YouTube 1334ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com) | YouTube 1405ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com) | YouTube 1858ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com) | YouTube 1897ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com) | YouTube 1933ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com) | YouTube 2049ms"
-      - "🇷🇺 [Rjsxrd] VLESS (gpuger1.inboxlv.app) | YouTube 2061ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (hysteria2.local) | YouTube 2110ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (w2y31bt.codyone.ru) | YouTube 2260ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com) | YouTube 2319ms"
-      - "🇷🇺 [Rjsxrd] VLESS (www.worldoftanks.eu) | YouTube 2393ms"
-      - "🇷🇺 [Rjsxrd] VLESS (worldoftanks.eu) | YouTube 2398ms"
-      - "🇷🇺 [Rjsxrd] VLESS (liggo.love) | YouTube 2659ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com) | YouTube 2698ms"
-      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2879ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com) | YouTube 3058ms"
-      - "🇷🇺 [RKP (БС)] VLESS (knrkqomrwmgogjuzpp.fcloudservices.site) | YouTube 3345ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 3484ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 3676ms"
-      - "🇷🇺 [RKP (БС)] VLESS (genconsult.cc) | YouTube 5858ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com) | YouTube 5904ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com) | YouTube 6739ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (ldesyobzxw.ygqldoczpowt.bid) | YouTube 342ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (31b300t.nl18.h1clayd.click) | YouTube 359ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (aszbk-ru-78dc.my-fade.cloud) | YouTube 365ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (gpuger1.inboxlv.app) | YouTube 373ms"
+      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 391ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 411ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (ybihyeyqnhgremzvnh.fcloudservices.site) | YouTube 428ms"
+      - "🇷🇺 [RKP (БС)] VLESS (v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com) | YouTube 440ms"
+      - "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 456ms"
+      - "🇷🇺 [RKP (БС)] VLESS (db55a1t.ch3.h1clayd.click) | YouTube 476ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (dualarrow.net) | YouTube 567ms"
+      - "🇷🇺 [RKP (БС)] VLESS (qmhqtjkrnwqriwdqek.fcloudservices.site) | YouTube 630ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (kz1.my-cdn.org) | YouTube 660ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (mother-earth.fyi) | YouTube 729ms"
+      - "🇷🇺 [RKP (БС)] VLESS (8d3887t.nl27.h1clayd.shop) | YouTube 876ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (58b7c9g.nl12.h1clayd.click) | YouTube 1075ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (f309e0t.fi24.h1clayd.shop) | YouTube 1131ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 1305ms"
+      - "🇷🇺 [HardVPN] VLESS (game.worldoftanks.eu) | YouTube 1390ms"
+      - "🇷🇺 [HardVPN] VLESS (lockheart.info) | YouTube 1419ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 1423ms"
+      - "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 1564ms"
+      - "🇷🇺 [HardVPN] VLESS (gofuture.games) | YouTube 1597ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 1614ms"
+      - "🇷🇺 [Rjsxrd] VLESS (www.worldoftanks.asia) | YouTube 2132ms"
+      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2136ms"
+      - "🇷🇺 [Rjsxrd] VLESS (worldoftanks.eu) | YouTube 2165ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.eu) | YouTube 2253ms"
+      - "🇷🇺 [RKP (БС)] VLESS (kz1.stich.my) | YouTube 2550ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (f3bca5t.se5.h1clayd.shop) | YouTube 2671ms"
+      - "🇷🇺 [RKP (БС)] VLESS (f2b773t.nl12.h1clayd.click) | YouTube 2682ms"
+      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.com) | YouTube 2704ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (liggo.love) | YouTube 2729ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (game.worldoftanks.eu) | YouTube 2736ms"
+      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2742ms"
+      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.eu) | YouTube 2817ms"
+      - "🇷🇺 [HardVPN] VLESS (liggo.love) | YouTube 2913ms"
+      - "🇷🇺 [RKP (БС)] VLESS (58b7c9g.nl27.h1clayd.shop) | YouTube 2945ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 3036ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (ac08d6g.nl12.h1clayd.click) | YouTube 3240ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 3397ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (3501c7g.nl22.h1clayd.shop) | YouTube 3440ms"
+      - "🇷🇺 [HardVPN] VLESS (smyk.com) | YouTube 4161ms"
+      - "🇷🇺 [HardVPN] VLESS (liggo.love) | YouTube 4174ms"
+      - "🇷🇺 [RKP (БС)] VLESS (genconsult.cc) | YouTube 4188ms"
+      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 4192ms"
+      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (hysteria2.local) | YouTube 4915ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (7f75edt.us17.h1clayd.shop) | YouTube 4937ms"
+      - "🇷🇺 [RKP (БС)] VLESS (dl.google.com) | YouTube 5559ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 6638ms"
 
   - name: 🇷🇺 Только Белые Списки (БС)
     type: url-test
@@ -631,70 +729,70 @@ proxy-groups:
     interval: 180
     tolerance: 50
     proxies:
-      - "🇷🇺 [RKP (БС)] VLESS (hhilnutrflfrukmlno.fcloudservices.site) | YouTube 287ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (171.22.183.158) | YouTube 287ms"
-      - "🇷🇺 [Rjsxrd] VLESS (169.128.68.58) | YouTube 332ms"
-      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 360ms"
-      - "🇷🇺 [RKP (БС)] VLESS (de.dotameridian.com) | YouTube 419ms"
-      - "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 421ms"
-      - "🇷🇺 [RKP (БС)] VLESS (se1.stich.my) | YouTube 424ms"
-      - "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 463ms"
-      - "🇷🇺 [RKP (БС)] VLESS (pl1.stich.my) | YouTube 502ms"
-      - "🇷🇺 [VlessForU (БС)] VLESS (dualarrow.net) | YouTube 508ms"
-      - "🇷🇺 [RKP (БС)] VLESS (qmhqtjkrnwqriwdqek.fcloudservices.site) | YouTube 615ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (kz1.my-cdn.org) | YouTube 623ms"
-      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 623ms"
-      - "🇷🇺 [Rjsxrd] VLESS (usr-6b09ce88-api-v3.alcors.net) | YouTube 632ms"
-      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 736ms"
-      - "🇷🇺 [Aetris (БС)] VLESS (mother-earth.fyi) | YouTube 742ms"
-      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 833ms"
-      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.com) | YouTube 838ms"
-      - "🇷🇺 [HardVPN] VLESS (gofuture.games) | YouTube 849ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (14f9d64f-tlsio0-tr9h64-1f1f1.hk3.hyhuawei.com) | YouTube 919ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com) | YouTube 934ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (497b711e-tpneo0-tzkd63-1jr1u.hk3.hyhuawei.com) | YouTube 947ms"
-      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 959ms"
-      - "🇷🇺 [Rjsxrd] VLESS (adheres-scruple.quick-cdn.net) | YouTube 960ms"
-      - "🇷🇺 [RKP (БС)] VLESS (21fe89t.de19.h1clayd.click) | YouTube 971ms"
-      - "🇷🇺 [Rjsxrd] VLESS (ghosts-spasm.quick-cdn.net) | YouTube 1023ms"
-      - "🇷🇺 [HardVPN] VLESS (smyk.com) | YouTube 1120ms"
-      - "🇷🇺 [HardVPN] VLESS (game.worldoftanks.eu) | YouTube 1254ms"
-      - "🇷🇺 [RKP (БС)] VLESS (dl.google.com) | YouTube 1334ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com) | YouTube 1405ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com) | YouTube 1858ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com) | YouTube 1897ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com) | YouTube 1933ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com) | YouTube 2049ms"
-      - "🇷🇺 [Rjsxrd] VLESS (gpuger1.inboxlv.app) | YouTube 2061ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (hysteria2.local) | YouTube 2110ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (w2y31bt.codyone.ru) | YouTube 2260ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com) | YouTube 2319ms"
-      - "🇷🇺 [Rjsxrd] VLESS (www.worldoftanks.eu) | YouTube 2393ms"
-      - "🇷🇺 [Rjsxrd] VLESS (worldoftanks.eu) | YouTube 2398ms"
-      - "🇷🇺 [Rjsxrd] VLESS (liggo.love) | YouTube 2659ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com) | YouTube 2698ms"
-      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2879ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com) | YouTube 3058ms"
-      - "🇷🇺 [RKP (БС)] VLESS (knrkqomrwmgogjuzpp.fcloudservices.site) | YouTube 3345ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 3484ms"
-      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 3676ms"
-      - "🇷🇺 [RKP (БС)] VLESS (genconsult.cc) | YouTube 5858ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com) | YouTube 5904ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com) | YouTube 6739ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (ldesyobzxw.ygqldoczpowt.bid) | YouTube 342ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (31b300t.nl18.h1clayd.click) | YouTube 359ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (aszbk-ru-78dc.my-fade.cloud) | YouTube 365ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (gpuger1.inboxlv.app) | YouTube 373ms"
+      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 391ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 411ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (ybihyeyqnhgremzvnh.fcloudservices.site) | YouTube 428ms"
+      - "🇷🇺 [RKP (БС)] VLESS (v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com) | YouTube 440ms"
+      - "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 456ms"
+      - "🇷🇺 [RKP (БС)] VLESS (db55a1t.ch3.h1clayd.click) | YouTube 476ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (dualarrow.net) | YouTube 567ms"
+      - "🇷🇺 [RKP (БС)] VLESS (qmhqtjkrnwqriwdqek.fcloudservices.site) | YouTube 630ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (kz1.my-cdn.org) | YouTube 660ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (mother-earth.fyi) | YouTube 729ms"
+      - "🇷🇺 [RKP (БС)] VLESS (8d3887t.nl27.h1clayd.shop) | YouTube 876ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (58b7c9g.nl12.h1clayd.click) | YouTube 1075ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (f309e0t.fi24.h1clayd.shop) | YouTube 1131ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 1305ms"
+      - "🇷🇺 [HardVPN] VLESS (game.worldoftanks.eu) | YouTube 1390ms"
+      - "🇷🇺 [HardVPN] VLESS (lockheart.info) | YouTube 1419ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 1423ms"
+      - "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 1564ms"
+      - "🇷🇺 [HardVPN] VLESS (gofuture.games) | YouTube 1597ms"
+      - "🇷🇺 [RKP (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 1614ms"
+      - "🇷🇺 [Rjsxrd] VLESS (www.worldoftanks.asia) | YouTube 2132ms"
+      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2136ms"
+      - "🇷🇺 [Rjsxrd] VLESS (worldoftanks.eu) | YouTube 2165ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.eu) | YouTube 2253ms"
+      - "🇷🇺 [RKP (БС)] VLESS (kz1.stich.my) | YouTube 2550ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (f3bca5t.se5.h1clayd.shop) | YouTube 2671ms"
+      - "🇷🇺 [RKP (БС)] VLESS (f2b773t.nl12.h1clayd.click) | YouTube 2682ms"
+      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.com) | YouTube 2704ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (liggo.love) | YouTube 2729ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (game.worldoftanks.eu) | YouTube 2736ms"
+      - "🇷🇺 [HardVPN] VLESS (8e6bb6t.lt4.h1clayd.click) | YouTube 2742ms"
+      - "🇷🇺 [HardVPN] VLESS (www.worldoftanks.eu) | YouTube 2817ms"
+      - "🇷🇺 [HardVPN] VLESS (liggo.love) | YouTube 2913ms"
+      - "🇷🇺 [RKP (БС)] VLESS (58b7c9g.nl27.h1clayd.shop) | YouTube 2945ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 3036ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (ac08d6g.nl12.h1clayd.click) | YouTube 3240ms"
+      - "🇷🇺 [HardVPN] VLESS (rss.worldoftanks.asia) | YouTube 3397ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (3501c7g.nl22.h1clayd.shop) | YouTube 3440ms"
+      - "🇷🇺 [HardVPN] VLESS (smyk.com) | YouTube 4161ms"
+      - "🇷🇺 [HardVPN] VLESS (liggo.love) | YouTube 4174ms"
+      - "🇷🇺 [RKP (БС)] VLESS (genconsult.cc) | YouTube 4188ms"
+      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (edge-ru8.dataload-cdn.ru) | YouTube 4192ms"
+      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (hysteria2.local) | YouTube 4915ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (7f75edt.us17.h1clayd.shop) | YouTube 4937ms"
+      - "🇷🇺 [RKP (БС)] VLESS (dl.google.com) | YouTube 5559ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 6638ms"
 
   - name: 🛡️ Fallback
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 180
     proxies:
-      - "🇷🇺 [RKP (БС)] VLESS (hhilnutrflfrukmlno.fcloudservices.site) | YouTube 287ms"
-      - "🇷🇺 [VlessForU (БС)] HYSTERIA2 (171.22.183.158) | YouTube 287ms"
-      - "🇷🇺 [Rjsxrd] VLESS (169.128.68.58) | YouTube 332ms"
-      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (dfleafaaejodeytqqe.fcloudservices.site) | YouTube 360ms"
-      - "🇷🇺 [RKP (БС)] VLESS (de.dotameridian.com) | YouTube 419ms"
-      - "🇷🇺 [RKP (БС)] VLESS (satube.karzino-connected.com) | YouTube 421ms"
-      - "🇷🇺 [RKP (БС)] VLESS (se1.stich.my) | YouTube 424ms"
-      - "🇷🇺 [RKP (БС)] VLESS (vmyjfvigssadxspypl.fcloudservices.site) | YouTube 463ms"
+      - "🇷🇺 [VlessForU (БС)] VLESS (ldesyobzxw.ygqldoczpowt.bid) | YouTube 342ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (31b300t.nl18.h1clayd.click) | YouTube 359ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (aszbk-ru-78dc.my-fade.cloud) | YouTube 365ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (gpuger1.inboxlv.app) | YouTube 373ms"
+      - "🇷🇺 [RKP (БС)] VLESS (usersilver.comparecarprices.org) | YouTube 391ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 411ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (ybihyeyqnhgremzvnh.fcloudservices.site) | YouTube 428ms"
+      - "🇷🇺 [RKP (БС)] VLESS (v.timentry.globalinetforallalwaysandneverbanyoubelieveme.com) | YouTube 440ms"
 
 rules:
   - DOMAIN-SUFFIX,ru,DIRECT
