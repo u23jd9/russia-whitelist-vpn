@@ -5422,5 +5422,17 @@
     "is_bs": false,
     "discovered_at": "2026-12-01 14:01:16 UTC",
     "id": 499
+  },
+  {
+    "name": "NiREvil/vless (README (AM.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://raw.githubusercontent.com/EEvanescence/4Diana/refs/heads/main/By-country/AM.txt",
+    "author": "NiREvil",
+    "link": "https://github.com/NiREvil/vless",
+    "stars": 1397,
+    "keys_count": 2,
+    "is_bs": false,
+    "discovered_at": "2026-12-03 09:29:06 UTC",
+    "id": 500
   }
 ]
