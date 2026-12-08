@@ -1,6 +1,6 @@
 # ============================================================
 # DELETEYOURVPN - Verified Russian Whitelist & Bypass Proxies
-# Generated: 2026-12-07 16:23:49 UTC
+# Generated: 2026-12-08 09:22:56 UTC
 # Total Working Nodes: 51 (Tested with YouTube)
 # ============================================================
 port: 7890
@@ -25,572 +25,187 @@ dns:
     - https://1.1.1.1/dns-query
 
 proxies:
-  - name: "🇷🇺 [Rjsxrd] VLESS (sub2.seguroservice.ru) | YouTube 673ms"
+  - name: "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 482ms"
     type: vless
-    server: 185.254.189.85
-    port: 443
-    uuid: "b12f4515-d42a-44e8-a657-61aca6203cb9"
+    server: 172.99.189.133
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: sub2.seguroservice.ru
+    servername: cloudflare.com
     reality-opts:
-      public-key: ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU
-      short-id: "0ec87f5575bcd41d"
-    client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 689ms"
-    type: hysteria2
-    server: 45.139.24.119
-    port: 25443
-    password: "BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA"
-    sni: hy2.u-xo.ru
-    skip-cert-verify: true
-  - name: "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 741ms"
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: random
+  - name: "🇷🇺 [Aetris (БС)] VLESS (24c-48cf-8-de-d.vitaminp.ir) | YouTube 787ms"
     type: vless
-    server: 5.23.53.44
+    server: 24c-48cf-8-de-d.vitaminp.ir
     port: 443
-    uuid: "62713f49-9138-410b-b249-7a53c843c5d2"
-    network: ws
+    uuid: "109fe686-024c-48cf-8f74-6a8e938a0464"
+    network: tcp
     tls: true
     udp: true
-    servername: baza221.wba-pn.ru
-  - name: "🇷🇺 [Ghost] VLESS (passport.yandex.ru) | YouTube 761ms"
+    flow: xtls-rprx-vision
+    servername: 24c-48cf-8-de-d.vitaminp.ir
+  - name: "🇷🇺 [Apex (БС)] VLESS (cloud.on3ok.com) | YouTube 810ms"
     type: vless
-    server: 78.159.246.83
-    port: 445
-    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    server: 88.216.130.52
+    port: 443
+    uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337"
     network: grpc
     tls: true
     udp: true
-    servername: passport.yandex.ru
+    servername: cloud.on3ok.com
     reality-opts:
-      public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-    client-fingerprint: safari
-  - name: "🇷🇺 [HardVPN] VLESS (crops-video.download) | YouTube 790ms"
+      public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
+      short-id: "d1a124bd123d6fd6"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 862ms"
     type: vless
-    server: 104.224.47.72
+    server: 109.106.15.99
     port: 443
-    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    uuid: "c1e03378-a52a-0004-898a-1edd57c26ed5"
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: crops-video.download
+    servername: key-master-saver.com
     reality-opts:
-      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+      short-id: "1c3e8241a8743df9"
     client-fingerprint: chrome
-  - name: "🇷🇺 [Rjsxrd] VLESS (passport.yandex.ru) | YouTube 814ms"
+  - name: "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 868ms"
     type: vless
-    server: 46.243.234.101
-    port: 445
-    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
-    network: grpc
+    server: 37.46.199.138
+    port: 443
+    uuid: "14185c26-c66d-0004-ac76-8718af263464"
+    network: tcp
     tls: true
     udp: true
-    servername: passport.yandex.ru
+    flow: xtls-rprx-vision
+    servername: key-master-saver.com
     reality-opts:
-      public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-    client-fingerprint: firefox
-  - name: "🇷🇺 [HardVPN] VLESS (ae1.nfnpx.online) | YouTube 902ms"
+      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+      short-id: "1c3e8241a8743df9"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (tr1.nfnpx.online) | YouTube 883ms"
     type: vless
-    server: 144.31.130.140
+    server: 144.31.130.96
     port: 443
     uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: ae1.nfnpx.online
+    servername: tr1.nfnpx.online
     reality-opts:
-      public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
-      short-id: "eda3fdbedf69a6a3"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [Rjsxrd] VLESS (6b128932-v4.cervantes.org.uk) | YouTube 903ms"
-    type: vless
-    server: 196.198.111.205
-    port: 8443
-    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: 6b128932-v4.cervantes.org.uk
-  - name: "🇷🇺 [Rjsxrd] VLESS (yahoo.com) | YouTube 981ms"
-    type: vless
-    server: 82.39.171.12
-    port: 443
-    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: yahoo.com
-    reality-opts:
-      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-      short-id: "c39cc7310a"
+      public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+      short-id: "76fcb5564b425e62"
     client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 1031ms"
+  - name: "🇷🇺 [Apex (БС)] VLESS (max.ru) | YouTube 969ms"
     type: vless
-    server: 212.41.28.104
+    server: 194.67.120.41
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: tcp
-    tls: true
-    udp: true
-    servername: akzvjfpucditncujua.fcloudservices.site
-  - name: "🇷🇺 [Rjsxrd] TROJAN (static.24ip.me) | YouTube 1049ms"
-    type: trojan
-    server: 151.115.101.137
-    port: 443
-    password: "LWu8e6StnEM9z40X5PeBNpX6nGr97ZD3"
-    udp: true
-    sni: static.24ip.me
-  - name: "🇷🇺 [Kizяк (БС)] VLESS (pxpeqpugxqgenehgaf.fcloudservices.site) | YouTube 1070ms"
-    type: vless
-    server: 176.114.83.151
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: tcp
-    tls: true
-    udp: true
-    servername: pxpeqpugxqgenehgaf.fcloudservices.site
-  - name: "🇷🇺 [HardVPN] VLESS (latvia-1.shared-download.vip) | YouTube 1073ms"
-    type: vless
-    server: latvia-1.shared-download.vip
-    port: 443
-    uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
+    uuid: "4b7f39c2-9d94-4fe2-aa11-127eaa15f04f"
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: latvia-1.shared-download.vip
+    servername: max.ru
     reality-opts:
-      public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
-      short-id: "6ba85179e30d4fc2"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [Ghost] VLESS (api-v2-6b128932.vmagnum.win) | YouTube 1088ms"
-    type: vless
-    server: nl.alpheratzz.org
-    port: 8443
-    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: api-v2-6b128932.vmagnum.win
-  - name: "🇷🇺 [HardVPN] VLESS (pl.galacticworld.online) | YouTube 1140ms"
-    type: vless
-    server: pl.galacticworld.online
-    port: 443
-    uuid: "ecc0e60a-f2cc-4266-8353-b228df89730a"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: pl.galacticworld.online
-    reality-opts:
-      public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-    client-fingerprint: qq
-  - name: "🇷🇺 [Rjsxrd] VLESS (lesnoy-cherdak.duckdns.org) | YouTube 1145ms"
-    type: vless
-    server: 212.115.55.88
-    port: 8443
-    uuid: "ccfeb51c-4d82-498c-a35a-d5681e2e17ef"
-    network: grpc
-    tls: true
-    udp: true
-    servername: lesnoy-cherdak.duckdns.org
-  - name: "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 1157ms"
-    type: hysteria2
-    server: hy2.u-xo.ru
-    port: 25443
-    password: "BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA"
-    sni: hy2.u-xo.ru
-    skip-cert-verify: true
-  - name: "🇷🇺 [HardVPN] VLESS (ea3933t.fi1.h1clayd.click) | YouTube 1186ms"
-    type: vless
-    server: 13.141.36.164
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: tcp
-    tls: true
-    udp: true
-    servername: ea3933t.fi1.h1clayd.click
-    reality-opts:
-      public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
-      short-id: "8bb8b79f1b956c75"
-    client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] VLESS (betmenvpn.store) | YouTube 1295ms"
-    type: vless
-    server: 170.168.12.18
-    port: 8443
-    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: betmenvpn.store
-    reality-opts:
-      public-key: 6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg
-      short-id: "583da7ff2ec7efa9"
-    client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] HYSTERIA2 (hy-us-102-154.w-mebel.pro) | YouTube 1322ms"
-    type: hysteria2
-    server: 84.32.54.215
-    port: 443
-    password: "ed27e986-9002-4e0a-aa2a-4e278afa4ebc"
-    sni: hy-us-102-154.w-mebel.pro
-    skip-cert-verify: true
-  - name: "🇷🇺 [HardVPN] VLESS (brookhaven.moltex.click) | YouTube 1325ms"
-    type: vless
-    server: brookhaven.moltex.click
-    port: 443
-    uuid: "6628ffb7-9def-41d0-827b-aced6bc5b074"
-    network: grpc
-    tls: true
-    udp: true
-    servername: brookhaven.moltex.click
-  - name: "🇷🇺 [HardVPN] VLESS (362c1eg.se1.h1clayd.click) | YouTube 1450ms"
-    type: vless
-    server: 362c1eg.se1.h1clayd.click
-    port: 443
-    uuid: "c82031be-e90f-4b15-ab4f-7ccef236d3ca"
-    network: grpc
-    tls: true
-    udp: true
-    servername: 362c1eg.se1.h1clayd.click
-    reality-opts:
-      public-key: BLhS7fE4Yh6kAADw7yRIn2PzKun-JDagJHJNOePYRSY
-      short-id: "bee802ae4ab66496"
-    client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 1699ms"
-    type: vless
-    server: 164.37.224.230
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: grpc
-    tls: true
-    udp: true
-    servername: 961ec0g.nl13.h1clayd.click
-    reality-opts:
-      public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-      short-id: "6d289ff0f47c0aac"
+      public-key: 5ygCWXb78QD_GC07Ena8p0coHAaVSHasncE8v5bCG0U
+      short-id: "aeecbe07"
     client-fingerprint: edge
-  - name: "🇷🇺 [HardVPN] VLESS (s3.plumstatic.com) | YouTube 1763ms"
+  - name: "🇷🇺 [HardVPN] VLESS (31-58-182-10.sslip.io) | YouTube 1007ms"
     type: vless
-    server: s3.plumstatic.com
+    server: 31.58.182.10
     port: 443
-    uuid: "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
-    network: ws
-    tls: true
-    udp: true
-    servername: s3.plumstatic.com
-  - name: "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 1824ms"
-    type: vless
-    server: 195.206.235.110
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
     network: grpc
     tls: true
     udp: true
-    servername: 717252g.nl8.h1clayd.click
+    servername: 31-58-182-10.sslip.io
     reality-opts:
-      public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-      short-id: "d3bd772514c87d28"
+      public-key: m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc
+      short-id: "011cbb7196964a86"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (www.tradingview.com) | YouTube 1007ms"
+    type: vless
+    server: 83.243.86.189
+    port: 443
+    uuid: "cd78f948-69a7-43e6-b1b3-fa09eba50d5d"
+    network: tcp
+    tls: true
+    udp: true
+    servername: www.tradingview.com
+    reality-opts:
+      public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+      short-id: "3d6eb45b18abfd6a"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [Apex (БС)] VLESS (kookas.fi) | YouTube 1012ms"
+    type: vless
+    server: 72.56.243.30
+    port: 25566
+    uuid: "d0b49e09-bcc1-4536-8940-25ed01d9e8de"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: kookas.fi
+    reality-opts:
+      public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+      short-id: "43dcff53849b81e6"
     client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] HYSTERIA2 (mother-earth.fyi) | YouTube 1943ms"
+  - name: "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] HYSTERIA2 (mother-earth.fyi) | YouTube 1033ms"
     type: hysteria2
-    server: 128.254.186.113
+    server: 128.254.186.222
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: mother-earth.fyi
     skip-cert-verify: true
-  - name: "🇷🇺 [Diversan313/apex-parser (README (alive_plain_full.txt))] VLESS (s3.t2.ru) | YouTube 2122ms"
+  - name: "🇷🇺 [HardVPN] VLESS (www.samsung.com) | YouTube 1043ms"
     type: vless
-    server: ru1.bobrvpn.cc
-    port: 44547
-    uuid: "e3ee2669-c8e6-4c1d-a010-eb64479b2143"
+    server: 2.59.183.167
+    port: 443
+    uuid: "301d514e-4aa0-47b0-ba44-a0cb891cd52f"
     network: tcp
     tls: true
     udp: true
-    flow: xtls-rprx-vision
-    servername: s3.t2.ru
+    servername: www.samsung.com
     reality-opts:
-      public-key: yAQCfn9tSlgbRTSOasV3Rpl4y84pOqVYjTTX10J7XzM
-      short-id: "15b80494a8d7cc4f"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (805c0et.il1.safetunn.shop) | YouTube 2164ms"
-    type: vless
-    server: 45.9.120.46
-    port: 443
-    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: 805c0et.il1.safetunn.shop
-    reality-opts:
-      public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
-      short-id: "f29a40c384d08fe7"
-    client-fingerprint: edge
-  - name: "🇷🇺 [MrRabbitson/RabbitProxyZ-proxy-list (sub.txt)] VLESS (yandex.net) | YouTube 2314ms"
-    type: vless
-    server: 144.31.217.17
-    port: 443
-    uuid: "8ea0665e-dee3-418c-8822-1f70f350f2db"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: yandex.net
-    reality-opts:
-      public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
-      short-id: "86b80f1e713a33ad"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 2319ms"
-    type: vless
-    server: xray1-direct-mci1-fs-ce.freesocks.work
-    port: 443
-    uuid: "1a6c9505-db97-4cb1-a388-32fb12f03a2e"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: dl.google.com
-    reality-opts:
-      public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 2709ms"
-    type: vless
-    server: 45.86.158.235
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: grpc
-    tls: true
-    udp: true
-    servername: 717252g.nl8.h1clayd.click
-    reality-opts:
-      public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-      short-id: "d3bd772514c87d28"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS | YouTube 2765ms"
-    type: vless
-    server: v5p.sabermusic.ir
-    port: 443
-    uuid: "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
-    network: tcp
-    tls: true
-    udp: true
-    servername: v5p.sabermusic.ir
-  - name: "🇷🇺 [HardVPN] VLESS (uk1.connectsuite.org) | YouTube 2789ms"
-    type: vless
-    server: 194.147.173.117
-    port: 443
-    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
-    network: ws
-    tls: true
-    udp: true
-    servername: uk1.connectsuite.org
-  - name: "🇷🇺 [HardVPN] VLESS (6d0d3ct.se5.h1clayd.shop) | YouTube 2872ms"
-    type: vless
-    server: 85.117.240.159
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    network: tcp
-    tls: true
-    udp: true
-    servername: 6d0d3ct.se5.h1clayd.shop
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: "5d790b096b251cd7"
+      public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
+      short-id: "a1b2c3d4"
     client-fingerprint: firefox
-  - name: "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 3101ms"
+  - name: "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 1071ms"
     type: vless
-    server: 195.206.235.74
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: grpc
-    tls: true
-    udp: true
-    servername: 961ec0g.nl13.h1clayd.click
-    reality-opts:
-      public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-      short-id: "6d289ff0f47c0aac"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 3144ms"
-    type: vless
-    server: 77.221.157.45
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: grpc
-    tls: true
-    udp: true
-    servername: 961ec0g.nl13.h1clayd.click
-    reality-opts:
-      public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-      short-id: "6d289ff0f47c0aac"
-    client-fingerprint: firefox
-  - name: "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 3326ms"
-    type: vless
-    server: 201.8.64.254
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: tcp
-    tls: true
-    udp: true
-    servername: 5d0319t.nl7.h1clayd.click
-    reality-opts:
-      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-      short-id: "361d0dd59c70516f"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 3605ms"
-    type: vless
-    server: 196.245.153.104
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: tcp
-    tls: true
-    udp: true
-    servername: 5d0319t.nl7.h1clayd.click
-    reality-opts:
-      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-      short-id: "361d0dd59c70516f"
-    client-fingerprint: firefox
-  - name: "🇷🇺 [Rjsxrd] VLESS (8cc3e3t.us12.safetunn.shop) | YouTube 3945ms"
-    type: vless
-    server: 8cc3e3t.us12.safetunn.shop
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: 8cc3e3t.us12.safetunn.shop
-    reality-opts:
-      public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-      short-id: "0fce982486ad9e62"
-    client-fingerprint: firefox
-  - name: "🇷🇺 [Kizяк (БС)] VLESS (knrkqomrwmgogjuzpp.fcloudservices.site) | YouTube 4032ms"
-    type: vless
-    server: 37.48.253.188
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: tcp
-    tls: true
-    udp: true
-    servername: knrkqomrwmgogjuzpp.fcloudservices.site
-  - name: "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 4099ms"
-    type: vless
-    server: baza221.wba-pn.ru
-    port: 443
-    uuid: "62713f49-9138-410b-b249-7a53c843c5d2"
-    network: ws
-    tls: true
-    udp: true
-    servername: baza221.wba-pn.ru
-  - name: "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 4420ms"
-    type: vless
-    server: 5.39.223.19
-    port: 443
-    uuid: "390117f1-8962-4d27-a904-a6cbfbb4b81d"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: dl.google.com
-    reality-opts:
-      public-key: BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0
-      short-id: "2f"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4513ms"
-    type: vless
-    server: 153.56.229.218
+    server: 179.254.115.118
     port: 443
     uuid: "26843758-24de-4f76-b5d0-624038e353c4"
     network: tcp
     tls: true
     udp: true
-    servername: 71b840t.de7.h1clayd.click
+    servername: 15d7fft.nl11.h1clayd.click
     reality-opts:
-      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-      short-id: "e572b6579ea525d4"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4607ms"
-    type: vless
-    server: 195.206.235.72
-    port: 443
-    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
-    network: tcp
-    tls: true
-    udp: true
-    servername: 71b840t.de7.h1clayd.click
-    reality-opts:
-      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-      short-id: "e572b6579ea525d4"
-    client-fingerprint: random
-  - name: "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4607ms"
-    type: vless
-    server: 201.8.71.251
-    port: 443
-    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
-    network: tcp
-    tls: true
-    udp: true
-    servername: 71b840t.de7.h1clayd.click
-    reality-opts:
-      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-      short-id: "e572b6579ea525d4"
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 4955ms"
-    type: vless
-    server: xray2-direct-mci1-fs-ce.freesocks.work
-    port: 443
-    uuid: "89f7b43c-454e-4b92-b27d-dd9836fad9c8"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: dl.google.com
-    reality-opts:
-      public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 5099ms"
-    type: vless
-    server: xray2-direct-mci1-fs-ce.freesocks.work
-    port: 443
-    uuid: "8afbc9cd-3441-4e96-abaf-5a508a13ca02"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: dl.google.com
-    reality-opts:
-      public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
-    client-fingerprint: chrome
-  - name: "🇷🇺 [HardVPN] VLESS (a5f590g.nl9.hopnode.icu) | YouTube 5229ms"
-    type: vless
-    server: a5f590g.nl9.hopnode.icu
-    port: 443
-    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
-    network: grpc
-    tls: true
-    udp: true
-    servername: a5f590g.nl9.hopnode.icu
-    reality-opts:
-      public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-      short-id: "fc8e5fe34703dbb7"
+      public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
+      short-id: "c71118d9399fb8c2"
     client-fingerprint: firefox
-  - name: "🇷🇺 [HardVPN] VLESS (xinnusvpn.duckdns.org) | YouTube 5310ms"
+  - name: "🇷🇺 [HardVPN] VLESS (tradingview.com) | YouTube 1278ms"
     type: vless
-    server: xinnusvpn.duckdns.org
-    port: 8443
-    uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
-    network: ws
+    server: 177.3.216.57
+    port: 443
+    uuid: "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd"
+    network: tcp
     tls: true
     udp: true
-    servername: xinnusvpn.duckdns.org
-  - name: "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 5408ms"
+    flow: xtls-rprx-vision
+    servername: tradingview.com
+    reality-opts:
+      public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+      short-id: "8f3c6e2a1b5d4f09"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 1285ms"
     type: vless
     server: 132.243.163.174
     port: 443
@@ -603,20 +218,477 @@ proxies:
       public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
       short-id: "c71118d9399fb8c2"
     client-fingerprint: firefox
-  - name: "🇷🇺 [HardVPN] VLESS (www.nvidia.com) | YouTube 5458ms"
+  - name: "🇷🇺 [HardVPN] VLESS (de.stream-node6.com) | YouTube 1333ms"
     type: vless
-    server: 152.70.58.201
+    server: 185.121.179.122
     port: 443
-    uuid: "8892e34a-339b-4526-b88d-cf68c516231c"
+    uuid: "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891"
     network: tcp
     tls: true
     udp: true
     flow: xtls-rprx-vision
-    servername: www.nvidia.com
+    servername: de.stream-node6.com
     reality-opts:
-      public-key: Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28
-      short-id: "52c723e0fad49689"
+      public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
+      short-id: "98753667b2406829"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [Ghost] VLESS (api-v2-6b128932.vmagnum.win) | YouTube 1356ms"
+    type: vless
+    server: nl.alpheratzz.org
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: api-v2-6b128932.vmagnum.win
+  - name: "🇷🇺 [HardVPN] VLESS (docs.mediadocs.online) | YouTube 1421ms"
+    type: vless
+    server: 217.60.25.67
+    port: 443
+    uuid: "36c7a91d-d589-4c26-ac59-a4999d700eb2"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: docs.mediadocs.online
+  - name: "🇷🇺 [HardVPN] VLESS (img.photostockhub.online) | YouTube 1502ms"
+    type: vless
+    server: 138.124.121.153
+    port: 443
+    uuid: "36c7a91d-d589-4c26-ac59-a4999d700eb2"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: img.photostockhub.online
+  - name: "🇷🇺 [HardVPN] VLESS (6d0d3ct.se5.h1clayd.shop) | YouTube 1519ms"
+    type: vless
+    server: 85.117.240.159
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: "5d790b096b251cd7"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [Apex (БС)] VLESS (kookas.fi) | YouTube 1686ms"
+    type: vless
+    server: 201.24.125.191
+    port: 25570
+    uuid: "4411b617-20d4-4cae-a7d9-15012bfa847b"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: kookas.fi
+    reality-opts:
+      public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+      short-id: "43dcff53849b81e6"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 1743ms"
+    type: vless
+    server: xray2-direct-mci1-fs-ce.freesocks.work
+    port: 443
+    uuid: "8afbc9cd-3441-4e96-abaf-5a508a13ca02"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: dl.google.com
+    reality-opts:
+      public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 1745ms"
+    type: vless
+    server: xray2-direct-mci1-fs-ce.freesocks.work
+    port: 443
+    uuid: "8f131606-d1a3-4e94-8cda-b6e946991d3e"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: dl.google.com
+    reality-opts:
+      public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (www.microsoft.com) | YouTube 1884ms"
+    type: vless
+    server: 158.101.151.157
+    port: 443
+    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.microsoft.com
+    reality-opts:
+      public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+      short-id: "684c7531e599dec0"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (pl.galacticworld.online) | YouTube 1893ms"
+    type: vless
+    server: 150.241.87.52
+    port: 443
+    uuid: "ecc0e60a-f2cc-4266-8353-b228df89730a"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: pl.galacticworld.online
+    reality-opts:
+      public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 1996ms"
+    type: vless
+    server: 45.86.158.235
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: grpc
+    tls: true
+    udp: true
+    servername: 717252g.nl8.h1clayd.click
+    reality-opts:
+      public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+      short-id: "d3bd772514c87d28"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 2028ms"
+    type: vless
+    server: 195.206.235.74
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: grpc
+    tls: true
+    udp: true
+    servername: 961ec0g.nl13.h1clayd.click
+    reality-opts:
+      public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
+      short-id: "6d289ff0f47c0aac"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (15b171g.nl7.h1clayd.click) | YouTube 2232ms"
+    type: vless
+    server: 79.182.70.232
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: grpc
+    tls: true
+    udp: true
+    servername: 15b171g.nl7.h1clayd.click
+    reality-opts:
+      public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+      short-id: "50a749f0eccb628c"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 2451ms"
+    type: vless
+    server: 71b840t.de7.h1clayd.click
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 71b840t.de7.h1clayd.click
+    reality-opts:
+      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+      short-id: "e572b6579ea525d4"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (4935e4t.de25.h1clayd.click) | YouTube 2461ms"
+    type: vless
+    server: 195.206.235.202
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 4935e4t.de25.h1clayd.click
+    reality-opts:
+      public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+      short-id: "6976d670818644cc"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [Apex (БС)] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2731ms"
+    type: vless
+    server: 196.196.148.85
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 5d0319t.nl7.h1clayd.click
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: "361d0dd59c70516f"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (15b171g.nl7.h1clayd.click) | YouTube 2748ms"
+    type: vless
+    server: 79.182.39.135
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: grpc
+    tls: true
+    udp: true
+    servername: 15b171g.nl7.h1clayd.click
+    reality-opts:
+      public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+      short-id: "50a749f0eccb628c"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2752ms"
+    type: vless
+    server: 201.8.64.254
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 5d0319t.nl7.h1clayd.click
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: "361d0dd59c70516f"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2757ms"
+    type: vless
+    server: 196.245.153.104
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 5d0319t.nl7.h1clayd.click
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: "361d0dd59c70516f"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2764ms"
+    type: vless
+    server: 79.182.70.220
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 5d0319t.nl7.h1clayd.click
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: "361d0dd59c70516f"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (c81246t.nl5.h1clayd.lol) | YouTube 2828ms"
+    type: vless
+    server: 45.88.176.232
+    port: 24475
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: c81246t.nl5.h1clayd.lol
+    reality-opts:
+      public-key: KiDVh-3eqWU2ar7yT32242Gqbv_0k4xhbaWzA3bv0Do
+      short-id: "d3ae50b6978da5d4"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [Aetris (БС)] VLESS (www.apple.com) | YouTube 3264ms"
+    type: vless
+    server: 151.241.173.79
+    port: 443
+    uuid: "9be4a83d-3717-418d-a845-e49147cf7d63"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.apple.com
+    reality-opts:
+      public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
+      short-id: "c0129ed0f372d951"
+    client-fingerprint: safari
+  - name: "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 3350ms"
+    type: vless
+    server: 195.206.235.72
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 71b840t.de7.h1clayd.click
+    reality-opts:
+      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+      short-id: "e572b6579ea525d4"
     client-fingerprint: random
+  - name: "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 3470ms"
+    type: vless
+    server: 201.8.71.251
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 71b840t.de7.h1clayd.click
+    reality-opts:
+      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+      short-id: "e572b6579ea525d4"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 4151ms"
+    type: vless
+    server: 167.17.64.176
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: "d4b7e8c1a9f2b3e5"
+    client-fingerprint: ios
+  - name: "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 4308ms"
+    type: vless
+    server: 8.220.198.29
+    port: 443
+    uuid: "91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality-opts:
+      public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
+      short-id: "ad9e6079"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [Aetris (БС)] VLESS (betmenvpn.store) | YouTube 4321ms"
+    type: vless
+    server: 194.147.88.91
+    port: 20116
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: betmenvpn.store
+    reality-opts:
+      public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+      short-id: "c8ac2d3510a3907b"
+    client-fingerprint: edge
+  - name: "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (d58353g.nl5.h1clayd.lol) | YouTube 4359ms"
+    type: vless
+    server: 45.88.176.232
+    port: 24476
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    network: grpc
+    tls: true
+    udp: true
+    servername: d58353g.nl5.h1clayd.lol
+    reality-opts:
+      public-key: m-mEwvXLTkkE8MgtmyVzTwEOl_deiiepHav6McPkZ30
+      short-id: "ca97165046a795de"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (691fd6t.de15.hopnode.icu) | YouTube 4365ms"
+    type: vless
+    server: 48.103.230.16
+    port: 443
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: 691fd6t.de15.hopnode.icu
+    reality-opts:
+      public-key: C7PupVjB7qRNSoIsmmb4W0WC68_bATFNynrPBbWtBks
+      short-id: "03aa1508a969c267"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [HardVPN] VLESS (no2.starmy.store) | YouTube 4393ms"
+    type: vless
+    server: leviko-no4383.shopingggg.ir
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: no2.starmy.store
+    reality-opts:
+      public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+      short-id: "e956f10dc81ca4e0"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (ea3933t.fi1.h1clayd.click) | YouTube 4566ms"
+    type: vless
+    server: ea3933t.fi1.h1clayd.click
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    network: tcp
+    tls: true
+    udp: true
+    servername: ea3933t.fi1.h1clayd.click
+    reality-opts:
+      public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+      short-id: "8bb8b79f1b956c75"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 4892ms"
+    type: vless
+    server: in.smrtai.top
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    network: tcp
+    tls: true
+    udp: true
+    servername: www.cloudflare.com
+    reality-opts:
+      public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+      short-id: "6bdc8320"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 5276ms"
+    type: vless
+    server: 164.37.224.51
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 5d0319t.nl7.h1clayd.click
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: "361d0dd59c70516f"
+    client-fingerprint: firefox
+  - name: "🇷🇺 [Apex (БС)] VLESS (google.com) | YouTube 5314ms"
+    type: vless
+    server: 185.224.210.89
+    port: 443
+    uuid: "9f8eb995-e392-41e8-94c4-ba8d84c96030"
+    network: tcp
+    tls: true
+    udp: true
+    servername: google.com
+    reality-opts:
+      public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
+      short-id: "31"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 5651ms"
+    type: vless
+    server: 82.118.19.153
+    port: 443
+    uuid: "adcaa148-7c66-4282-a81a-99ec8afa029d"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality-opts:
+      public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+      short-id: "670ed9f350bd8ee0"
+    client-fingerprint: chrome
+  - name: "🇷🇺 [Apex (БС)] VLESS (04535dt.us8.h1clayd.click) | YouTube 6113ms"
+    type: vless
+    server: 91.238.123.9
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: tcp
+    tls: true
+    udp: true
+    servername: 04535dt.us8.h1clayd.click
+    reality-opts:
+      public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
+      short-id: "ba2a3dce62b99092"
+    client-fingerprint: chrome
 
 proxy-groups:
   - name: 🛡️ Белые Списки (Выбор)
@@ -626,57 +698,57 @@ proxy-groups:
       - 🇷🇺 Только Белые Списки (БС)
       - 🛡️ Fallback
       - DIRECT
-      - "🇷🇺 [Rjsxrd] VLESS (sub2.seguroservice.ru) | YouTube 673ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 689ms"
-      - "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 741ms"
-      - "🇷🇺 [Ghost] VLESS (passport.yandex.ru) | YouTube 761ms"
-      - "🇷🇺 [HardVPN] VLESS (crops-video.download) | YouTube 790ms"
-      - "🇷🇺 [Rjsxrd] VLESS (passport.yandex.ru) | YouTube 814ms"
-      - "🇷🇺 [HardVPN] VLESS (ae1.nfnpx.online) | YouTube 902ms"
-      - "🇷🇺 [Rjsxrd] VLESS (6b128932-v4.cervantes.org.uk) | YouTube 903ms"
-      - "🇷🇺 [Rjsxrd] VLESS (yahoo.com) | YouTube 981ms"
-      - "🇷🇺 [Rjsxrd] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 1031ms"
-      - "🇷🇺 [Rjsxrd] TROJAN (static.24ip.me) | YouTube 1049ms"
-      - "🇷🇺 [Kizяк (БС)] VLESS (pxpeqpugxqgenehgaf.fcloudservices.site) | YouTube 1070ms"
-      - "🇷🇺 [HardVPN] VLESS (latvia-1.shared-download.vip) | YouTube 1073ms"
-      - "🇷🇺 [Ghost] VLESS (api-v2-6b128932.vmagnum.win) | YouTube 1088ms"
-      - "🇷🇺 [HardVPN] VLESS (pl.galacticworld.online) | YouTube 1140ms"
-      - "🇷🇺 [Rjsxrd] VLESS (lesnoy-cherdak.duckdns.org) | YouTube 1145ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 1157ms"
-      - "🇷🇺 [HardVPN] VLESS (ea3933t.fi1.h1clayd.click) | YouTube 1186ms"
-      - "🇷🇺 [Rjsxrd] VLESS (betmenvpn.store) | YouTube 1295ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy-us-102-154.w-mebel.pro) | YouTube 1322ms"
-      - "🇷🇺 [HardVPN] VLESS (brookhaven.moltex.click) | YouTube 1325ms"
-      - "🇷🇺 [HardVPN] VLESS (362c1eg.se1.h1clayd.click) | YouTube 1450ms"
-      - "🇷🇺 [Rjsxrd] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 1699ms"
-      - "🇷🇺 [HardVPN] VLESS (s3.plumstatic.com) | YouTube 1763ms"
-      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 1824ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (mother-earth.fyi) | YouTube 1943ms"
-      - "🇷🇺 [Diversan313/apex-parser (README (alive_plain_full.txt))] VLESS (s3.t2.ru) | YouTube 2122ms"
-      - "🇷🇺 [HardVPN] VLESS (805c0et.il1.safetunn.shop) | YouTube 2164ms"
-      - "🇷🇺 [MrRabbitson/RabbitProxyZ-proxy-list (sub.txt)] VLESS (yandex.net) | YouTube 2314ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 2319ms"
-      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 2709ms"
-      - "🇷🇺 [HardVPN] VLESS | YouTube 2765ms"
-      - "🇷🇺 [HardVPN] VLESS (uk1.connectsuite.org) | YouTube 2789ms"
-      - "🇷🇺 [HardVPN] VLESS (6d0d3ct.se5.h1clayd.shop) | YouTube 2872ms"
-      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 3101ms"
-      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 3144ms"
-      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 3326ms"
-      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 3605ms"
-      - "🇷🇺 [Rjsxrd] VLESS (8cc3e3t.us12.safetunn.shop) | YouTube 3945ms"
-      - "🇷🇺 [Kizяк (БС)] VLESS (knrkqomrwmgogjuzpp.fcloudservices.site) | YouTube 4032ms"
-      - "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 4099ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 4420ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4513ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4607ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4607ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 4955ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 5099ms"
-      - "🇷🇺 [HardVPN] VLESS (a5f590g.nl9.hopnode.icu) | YouTube 5229ms"
-      - "🇷🇺 [HardVPN] VLESS (xinnusvpn.duckdns.org) | YouTube 5310ms"
-      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 5408ms"
-      - "🇷🇺 [HardVPN] VLESS (www.nvidia.com) | YouTube 5458ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 482ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (24c-48cf-8-de-d.vitaminp.ir) | YouTube 787ms"
+      - "🇷🇺 [Apex (БС)] VLESS (cloud.on3ok.com) | YouTube 810ms"
+      - "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 862ms"
+      - "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 868ms"
+      - "🇷🇺 [HardVPN] VLESS (tr1.nfnpx.online) | YouTube 883ms"
+      - "🇷🇺 [Apex (БС)] VLESS (max.ru) | YouTube 969ms"
+      - "🇷🇺 [HardVPN] VLESS (31-58-182-10.sslip.io) | YouTube 1007ms"
+      - "🇷🇺 [HardVPN] VLESS (www.tradingview.com) | YouTube 1007ms"
+      - "🇷🇺 [Apex (БС)] VLESS (kookas.fi) | YouTube 1012ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] HYSTERIA2 (mother-earth.fyi) | YouTube 1033ms"
+      - "🇷🇺 [HardVPN] VLESS (www.samsung.com) | YouTube 1043ms"
+      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 1071ms"
+      - "🇷🇺 [HardVPN] VLESS (tradingview.com) | YouTube 1278ms"
+      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 1285ms"
+      - "🇷🇺 [HardVPN] VLESS (de.stream-node6.com) | YouTube 1333ms"
+      - "🇷🇺 [Ghost] VLESS (api-v2-6b128932.vmagnum.win) | YouTube 1356ms"
+      - "🇷🇺 [HardVPN] VLESS (docs.mediadocs.online) | YouTube 1421ms"
+      - "🇷🇺 [HardVPN] VLESS (img.photostockhub.online) | YouTube 1502ms"
+      - "🇷🇺 [HardVPN] VLESS (6d0d3ct.se5.h1clayd.shop) | YouTube 1519ms"
+      - "🇷🇺 [Apex (БС)] VLESS (kookas.fi) | YouTube 1686ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 1743ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 1745ms"
+      - "🇷🇺 [HardVPN] VLESS (www.microsoft.com) | YouTube 1884ms"
+      - "🇷🇺 [HardVPN] VLESS (pl.galacticworld.online) | YouTube 1893ms"
+      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 1996ms"
+      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 2028ms"
+      - "🇷🇺 [HardVPN] VLESS (15b171g.nl7.h1clayd.click) | YouTube 2232ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 2451ms"
+      - "🇷🇺 [HardVPN] VLESS (4935e4t.de25.h1clayd.click) | YouTube 2461ms"
+      - "🇷🇺 [Apex (БС)] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2731ms"
+      - "🇷🇺 [HardVPN] VLESS (15b171g.nl7.h1clayd.click) | YouTube 2748ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2752ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2757ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2764ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (c81246t.nl5.h1clayd.lol) | YouTube 2828ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (www.apple.com) | YouTube 3264ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 3350ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 3470ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 4151ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 4308ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (betmenvpn.store) | YouTube 4321ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (d58353g.nl5.h1clayd.lol) | YouTube 4359ms"
+      - "🇷🇺 [HardVPN] VLESS (691fd6t.de15.hopnode.icu) | YouTube 4365ms"
+      - "🇷🇺 [HardVPN] VLESS (no2.starmy.store) | YouTube 4393ms"
+      - "🇷🇺 [HardVPN] VLESS (ea3933t.fi1.h1clayd.click) | YouTube 4566ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 4892ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 5276ms"
+      - "🇷🇺 [Apex (БС)] VLESS (google.com) | YouTube 5314ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 5651ms"
+      - "🇷🇺 [Apex (БС)] VLESS (04535dt.us8.h1clayd.click) | YouTube 6113ms"
 
   - name: ⚡ Самый быстрый (URL-Test)
     type: url-test
@@ -684,57 +756,57 @@ proxy-groups:
     interval: 180
     tolerance: 50
     proxies:
-      - "🇷🇺 [Rjsxrd] VLESS (sub2.seguroservice.ru) | YouTube 673ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 689ms"
-      - "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 741ms"
-      - "🇷🇺 [Ghost] VLESS (passport.yandex.ru) | YouTube 761ms"
-      - "🇷🇺 [HardVPN] VLESS (crops-video.download) | YouTube 790ms"
-      - "🇷🇺 [Rjsxrd] VLESS (passport.yandex.ru) | YouTube 814ms"
-      - "🇷🇺 [HardVPN] VLESS (ae1.nfnpx.online) | YouTube 902ms"
-      - "🇷🇺 [Rjsxrd] VLESS (6b128932-v4.cervantes.org.uk) | YouTube 903ms"
-      - "🇷🇺 [Rjsxrd] VLESS (yahoo.com) | YouTube 981ms"
-      - "🇷🇺 [Rjsxrd] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 1031ms"
-      - "🇷🇺 [Rjsxrd] TROJAN (static.24ip.me) | YouTube 1049ms"
-      - "🇷🇺 [Kizяк (БС)] VLESS (pxpeqpugxqgenehgaf.fcloudservices.site) | YouTube 1070ms"
-      - "🇷🇺 [HardVPN] VLESS (latvia-1.shared-download.vip) | YouTube 1073ms"
-      - "🇷🇺 [Ghost] VLESS (api-v2-6b128932.vmagnum.win) | YouTube 1088ms"
-      - "🇷🇺 [HardVPN] VLESS (pl.galacticworld.online) | YouTube 1140ms"
-      - "🇷🇺 [Rjsxrd] VLESS (lesnoy-cherdak.duckdns.org) | YouTube 1145ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 1157ms"
-      - "🇷🇺 [HardVPN] VLESS (ea3933t.fi1.h1clayd.click) | YouTube 1186ms"
-      - "🇷🇺 [Rjsxrd] VLESS (betmenvpn.store) | YouTube 1295ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy-us-102-154.w-mebel.pro) | YouTube 1322ms"
-      - "🇷🇺 [HardVPN] VLESS (brookhaven.moltex.click) | YouTube 1325ms"
-      - "🇷🇺 [HardVPN] VLESS (362c1eg.se1.h1clayd.click) | YouTube 1450ms"
-      - "🇷🇺 [Rjsxrd] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 1699ms"
-      - "🇷🇺 [HardVPN] VLESS (s3.plumstatic.com) | YouTube 1763ms"
-      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 1824ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (mother-earth.fyi) | YouTube 1943ms"
-      - "🇷🇺 [Diversan313/apex-parser (README (alive_plain_full.txt))] VLESS (s3.t2.ru) | YouTube 2122ms"
-      - "🇷🇺 [HardVPN] VLESS (805c0et.il1.safetunn.shop) | YouTube 2164ms"
-      - "🇷🇺 [MrRabbitson/RabbitProxyZ-proxy-list (sub.txt)] VLESS (yandex.net) | YouTube 2314ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 2319ms"
-      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 2709ms"
-      - "🇷🇺 [HardVPN] VLESS | YouTube 2765ms"
-      - "🇷🇺 [HardVPN] VLESS (uk1.connectsuite.org) | YouTube 2789ms"
-      - "🇷🇺 [HardVPN] VLESS (6d0d3ct.se5.h1clayd.shop) | YouTube 2872ms"
-      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 3101ms"
-      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 3144ms"
-      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 3326ms"
-      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 3605ms"
-      - "🇷🇺 [Rjsxrd] VLESS (8cc3e3t.us12.safetunn.shop) | YouTube 3945ms"
-      - "🇷🇺 [Kizяк (БС)] VLESS (knrkqomrwmgogjuzpp.fcloudservices.site) | YouTube 4032ms"
-      - "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 4099ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 4420ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4513ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4607ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4607ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 4955ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 5099ms"
-      - "🇷🇺 [HardVPN] VLESS (a5f590g.nl9.hopnode.icu) | YouTube 5229ms"
-      - "🇷🇺 [HardVPN] VLESS (xinnusvpn.duckdns.org) | YouTube 5310ms"
-      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 5408ms"
-      - "🇷🇺 [HardVPN] VLESS (www.nvidia.com) | YouTube 5458ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 482ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (24c-48cf-8-de-d.vitaminp.ir) | YouTube 787ms"
+      - "🇷🇺 [Apex (БС)] VLESS (cloud.on3ok.com) | YouTube 810ms"
+      - "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 862ms"
+      - "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 868ms"
+      - "🇷🇺 [HardVPN] VLESS (tr1.nfnpx.online) | YouTube 883ms"
+      - "🇷🇺 [Apex (БС)] VLESS (max.ru) | YouTube 969ms"
+      - "🇷🇺 [HardVPN] VLESS (31-58-182-10.sslip.io) | YouTube 1007ms"
+      - "🇷🇺 [HardVPN] VLESS (www.tradingview.com) | YouTube 1007ms"
+      - "🇷🇺 [Apex (БС)] VLESS (kookas.fi) | YouTube 1012ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] HYSTERIA2 (mother-earth.fyi) | YouTube 1033ms"
+      - "🇷🇺 [HardVPN] VLESS (www.samsung.com) | YouTube 1043ms"
+      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 1071ms"
+      - "🇷🇺 [HardVPN] VLESS (tradingview.com) | YouTube 1278ms"
+      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 1285ms"
+      - "🇷🇺 [HardVPN] VLESS (de.stream-node6.com) | YouTube 1333ms"
+      - "🇷🇺 [Ghost] VLESS (api-v2-6b128932.vmagnum.win) | YouTube 1356ms"
+      - "🇷🇺 [HardVPN] VLESS (docs.mediadocs.online) | YouTube 1421ms"
+      - "🇷🇺 [HardVPN] VLESS (img.photostockhub.online) | YouTube 1502ms"
+      - "🇷🇺 [HardVPN] VLESS (6d0d3ct.se5.h1clayd.shop) | YouTube 1519ms"
+      - "🇷🇺 [Apex (БС)] VLESS (kookas.fi) | YouTube 1686ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 1743ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 1745ms"
+      - "🇷🇺 [HardVPN] VLESS (www.microsoft.com) | YouTube 1884ms"
+      - "🇷🇺 [HardVPN] VLESS (pl.galacticworld.online) | YouTube 1893ms"
+      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 1996ms"
+      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 2028ms"
+      - "🇷🇺 [HardVPN] VLESS (15b171g.nl7.h1clayd.click) | YouTube 2232ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 2451ms"
+      - "🇷🇺 [HardVPN] VLESS (4935e4t.de25.h1clayd.click) | YouTube 2461ms"
+      - "🇷🇺 [Apex (БС)] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2731ms"
+      - "🇷🇺 [HardVPN] VLESS (15b171g.nl7.h1clayd.click) | YouTube 2748ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2752ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2757ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2764ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (c81246t.nl5.h1clayd.lol) | YouTube 2828ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (www.apple.com) | YouTube 3264ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 3350ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 3470ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 4151ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 4308ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (betmenvpn.store) | YouTube 4321ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (d58353g.nl5.h1clayd.lol) | YouTube 4359ms"
+      - "🇷🇺 [HardVPN] VLESS (691fd6t.de15.hopnode.icu) | YouTube 4365ms"
+      - "🇷🇺 [HardVPN] VLESS (no2.starmy.store) | YouTube 4393ms"
+      - "🇷🇺 [HardVPN] VLESS (ea3933t.fi1.h1clayd.click) | YouTube 4566ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 4892ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 5276ms"
+      - "🇷🇺 [Apex (БС)] VLESS (google.com) | YouTube 5314ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 5651ms"
+      - "🇷🇺 [Apex (БС)] VLESS (04535dt.us8.h1clayd.click) | YouTube 6113ms"
 
   - name: 🇷🇺 Только Белые Списки (БС)
     type: url-test
@@ -742,71 +814,71 @@ proxy-groups:
     interval: 180
     tolerance: 50
     proxies:
-      - "🇷🇺 [Rjsxrd] VLESS (sub2.seguroservice.ru) | YouTube 673ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 689ms"
-      - "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 741ms"
-      - "🇷🇺 [Ghost] VLESS (passport.yandex.ru) | YouTube 761ms"
-      - "🇷🇺 [HardVPN] VLESS (crops-video.download) | YouTube 790ms"
-      - "🇷🇺 [Rjsxrd] VLESS (passport.yandex.ru) | YouTube 814ms"
-      - "🇷🇺 [HardVPN] VLESS (ae1.nfnpx.online) | YouTube 902ms"
-      - "🇷🇺 [Rjsxrd] VLESS (6b128932-v4.cervantes.org.uk) | YouTube 903ms"
-      - "🇷🇺 [Rjsxrd] VLESS (yahoo.com) | YouTube 981ms"
-      - "🇷🇺 [Rjsxrd] VLESS (akzvjfpucditncujua.fcloudservices.site) | YouTube 1031ms"
-      - "🇷🇺 [Rjsxrd] TROJAN (static.24ip.me) | YouTube 1049ms"
-      - "🇷🇺 [Kizяк (БС)] VLESS (pxpeqpugxqgenehgaf.fcloudservices.site) | YouTube 1070ms"
-      - "🇷🇺 [HardVPN] VLESS (latvia-1.shared-download.vip) | YouTube 1073ms"
-      - "🇷🇺 [Ghost] VLESS (api-v2-6b128932.vmagnum.win) | YouTube 1088ms"
-      - "🇷🇺 [HardVPN] VLESS (pl.galacticworld.online) | YouTube 1140ms"
-      - "🇷🇺 [Rjsxrd] VLESS (lesnoy-cherdak.duckdns.org) | YouTube 1145ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 1157ms"
-      - "🇷🇺 [HardVPN] VLESS (ea3933t.fi1.h1clayd.click) | YouTube 1186ms"
-      - "🇷🇺 [Rjsxrd] VLESS (betmenvpn.store) | YouTube 1295ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy-us-102-154.w-mebel.pro) | YouTube 1322ms"
-      - "🇷🇺 [HardVPN] VLESS (brookhaven.moltex.click) | YouTube 1325ms"
-      - "🇷🇺 [HardVPN] VLESS (362c1eg.se1.h1clayd.click) | YouTube 1450ms"
-      - "🇷🇺 [Rjsxrd] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 1699ms"
-      - "🇷🇺 [HardVPN] VLESS (s3.plumstatic.com) | YouTube 1763ms"
-      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 1824ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (mother-earth.fyi) | YouTube 1943ms"
-      - "🇷🇺 [Diversan313/apex-parser (README (alive_plain_full.txt))] VLESS (s3.t2.ru) | YouTube 2122ms"
-      - "🇷🇺 [HardVPN] VLESS (805c0et.il1.safetunn.shop) | YouTube 2164ms"
-      - "🇷🇺 [MrRabbitson/RabbitProxyZ-proxy-list (sub.txt)] VLESS (yandex.net) | YouTube 2314ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 2319ms"
-      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 2709ms"
-      - "🇷🇺 [HardVPN] VLESS | YouTube 2765ms"
-      - "🇷🇺 [HardVPN] VLESS (uk1.connectsuite.org) | YouTube 2789ms"
-      - "🇷🇺 [HardVPN] VLESS (6d0d3ct.se5.h1clayd.shop) | YouTube 2872ms"
-      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 3101ms"
-      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 3144ms"
-      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 3326ms"
-      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 3605ms"
-      - "🇷🇺 [Rjsxrd] VLESS (8cc3e3t.us12.safetunn.shop) | YouTube 3945ms"
-      - "🇷🇺 [Kizяк (БС)] VLESS (knrkqomrwmgogjuzpp.fcloudservices.site) | YouTube 4032ms"
-      - "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 4099ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 4420ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4513ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4607ms"
-      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 4607ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 4955ms"
-      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 5099ms"
-      - "🇷🇺 [HardVPN] VLESS (a5f590g.nl9.hopnode.icu) | YouTube 5229ms"
-      - "🇷🇺 [HardVPN] VLESS (xinnusvpn.duckdns.org) | YouTube 5310ms"
-      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 5408ms"
-      - "🇷🇺 [HardVPN] VLESS (www.nvidia.com) | YouTube 5458ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 482ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (24c-48cf-8-de-d.vitaminp.ir) | YouTube 787ms"
+      - "🇷🇺 [Apex (БС)] VLESS (cloud.on3ok.com) | YouTube 810ms"
+      - "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 862ms"
+      - "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 868ms"
+      - "🇷🇺 [HardVPN] VLESS (tr1.nfnpx.online) | YouTube 883ms"
+      - "🇷🇺 [Apex (БС)] VLESS (max.ru) | YouTube 969ms"
+      - "🇷🇺 [HardVPN] VLESS (31-58-182-10.sslip.io) | YouTube 1007ms"
+      - "🇷🇺 [HardVPN] VLESS (www.tradingview.com) | YouTube 1007ms"
+      - "🇷🇺 [Apex (БС)] VLESS (kookas.fi) | YouTube 1012ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] HYSTERIA2 (mother-earth.fyi) | YouTube 1033ms"
+      - "🇷🇺 [HardVPN] VLESS (www.samsung.com) | YouTube 1043ms"
+      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 1071ms"
+      - "🇷🇺 [HardVPN] VLESS (tradingview.com) | YouTube 1278ms"
+      - "🇷🇺 [HardVPN] VLESS (15d7fft.nl11.h1clayd.click) | YouTube 1285ms"
+      - "🇷🇺 [HardVPN] VLESS (de.stream-node6.com) | YouTube 1333ms"
+      - "🇷🇺 [Ghost] VLESS (api-v2-6b128932.vmagnum.win) | YouTube 1356ms"
+      - "🇷🇺 [HardVPN] VLESS (docs.mediadocs.online) | YouTube 1421ms"
+      - "🇷🇺 [HardVPN] VLESS (img.photostockhub.online) | YouTube 1502ms"
+      - "🇷🇺 [HardVPN] VLESS (6d0d3ct.se5.h1clayd.shop) | YouTube 1519ms"
+      - "🇷🇺 [Apex (БС)] VLESS (kookas.fi) | YouTube 1686ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 1743ms"
+      - "🇷🇺 [HardVPN] VLESS (dl.google.com) | YouTube 1745ms"
+      - "🇷🇺 [HardVPN] VLESS (www.microsoft.com) | YouTube 1884ms"
+      - "🇷🇺 [HardVPN] VLESS (pl.galacticworld.online) | YouTube 1893ms"
+      - "🇷🇺 [HardVPN] VLESS (717252g.nl8.h1clayd.click) | YouTube 1996ms"
+      - "🇷🇺 [HardVPN] VLESS (961ec0g.nl13.h1clayd.click) | YouTube 2028ms"
+      - "🇷🇺 [HardVPN] VLESS (15b171g.nl7.h1clayd.click) | YouTube 2232ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 2451ms"
+      - "🇷🇺 [HardVPN] VLESS (4935e4t.de25.h1clayd.click) | YouTube 2461ms"
+      - "🇷🇺 [Apex (БС)] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2731ms"
+      - "🇷🇺 [HardVPN] VLESS (15b171g.nl7.h1clayd.click) | YouTube 2748ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2752ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2757ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 2764ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (c81246t.nl5.h1clayd.lol) | YouTube 2828ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (www.apple.com) | YouTube 3264ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 3350ms"
+      - "🇷🇺 [HardVPN] VLESS (71b840t.de7.h1clayd.click) | YouTube 3470ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 4151ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 4308ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (betmenvpn.store) | YouTube 4321ms"
+      - "🇷🇺 [FalerChannel/FalerChannel (README (whitelistkeys))] VLESS (d58353g.nl5.h1clayd.lol) | YouTube 4359ms"
+      - "🇷🇺 [HardVPN] VLESS (691fd6t.de15.hopnode.icu) | YouTube 4365ms"
+      - "🇷🇺 [HardVPN] VLESS (no2.starmy.store) | YouTube 4393ms"
+      - "🇷🇺 [HardVPN] VLESS (ea3933t.fi1.h1clayd.click) | YouTube 4566ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 4892ms"
+      - "🇷🇺 [HardVPN] VLESS (5d0319t.nl7.h1clayd.click) | YouTube 5276ms"
+      - "🇷🇺 [Apex (БС)] VLESS (google.com) | YouTube 5314ms"
+      - "🇷🇺 [HardVPN] VLESS (www.cloudflare.com) | YouTube 5651ms"
+      - "🇷🇺 [Apex (БС)] VLESS (04535dt.us8.h1clayd.click) | YouTube 6113ms"
 
   - name: 🛡️ Fallback
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 180
     proxies:
-      - "🇷🇺 [Rjsxrd] VLESS (sub2.seguroservice.ru) | YouTube 673ms"
-      - "🇷🇺 [Rjsxrd] HYSTERIA2 (hy2.u-xo.ru) | YouTube 689ms"
-      - "🇷🇺 [Rjsxrd] VLESS (baza221.wba-pn.ru) | YouTube 741ms"
-      - "🇷🇺 [Ghost] VLESS (passport.yandex.ru) | YouTube 761ms"
-      - "🇷🇺 [HardVPN] VLESS (crops-video.download) | YouTube 790ms"
-      - "🇷🇺 [Rjsxrd] VLESS (passport.yandex.ru) | YouTube 814ms"
-      - "🇷🇺 [HardVPN] VLESS (ae1.nfnpx.online) | YouTube 902ms"
-      - "🇷🇺 [Rjsxrd] VLESS (6b128932-v4.cervantes.org.uk) | YouTube 903ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (cloudflare.com) | YouTube 482ms"
+      - "🇷🇺 [Aetris (БС)] VLESS (24c-48cf-8-de-d.vitaminp.ir) | YouTube 787ms"
+      - "🇷🇺 [Apex (БС)] VLESS (cloud.on3ok.com) | YouTube 810ms"
+      - "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 862ms"
+      - "🇷🇺 [HardVPN] VLESS (key-master-saver.com) | YouTube 868ms"
+      - "🇷🇺 [HardVPN] VLESS (tr1.nfnpx.online) | YouTube 883ms"
+      - "🇷🇺 [Apex (БС)] VLESS (max.ru) | YouTube 969ms"
+      - "🇷🇺 [HardVPN] VLESS (31-58-182-10.sslip.io) | YouTube 1007ms"
 
 rules:
   - DOMAIN-SUFFIX,ru,DIRECT
