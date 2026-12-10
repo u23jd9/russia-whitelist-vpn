@@ -3,8 +3,8 @@
 > **Автоматически валидированный каталог серверов для работы в белых списках мобильных операторов РФ и обхода DPI.**
 > Все серверы протестированы на сквозное соединение с **YouTube** и ресурсами Google.
 
-📅 **Последнее обновление:** `2026-12-09 10:23:31 UTC`  
-⚡ **Проверенных рабочих серверов:** `6` шт. (из них строго в БС: `6` шт.)
+📅 **Последнее обновление:** `2026-12-10 14:47:10 UTC`  
+⚡ **Проверенных рабочих серверов:** `50` шт. (из них строго в БС: `5` шт.)
 
 ---
 
@@ -35,10 +35,10 @@
 | 8 | **Игарëк (ЧС)** | `ЧС` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 9 | **Zieng2** | `БС` | 0 | [zieng2](https://github.com/zieng2/wl) |
 | 10 | **Hiddifycode** | `Универсальный` | 0 | [Remiuc0ff](https://github.com/Remiuc0ff/Hiddifycode) |
-| 11 | **RKP (БС)** | `БС` | **3** | [Роскомпозор](https://hub.mos.ru/rkp/sub-roskompozor) |
+| 11 | **RKP (БС)** | `БС` | 0 | [Роскомпозор](https://hub.mos.ru/rkp/sub-roskompozor) |
 | 12 | **RKP (ЧС)** | `ЧС` | 0 | [Роскомпозор](https://hub.mos.ru/rkp/sub-roskompozor) |
 | 13 | **Rjsxrd** | `БС/Обход` | 0 | [whoahaow](https://github.com/whoahaow/rjsxrd) |
-| 14 | **VlessForU (БС)** | `БС` | **3** | [VlessForU](https://vlessfo.ru) |
+| 14 | **VlessForU (БС)** | `БС` | 0 | [VlessForU](https://vlessfo.ru) |
 | 15 | **AirLink** | `Универсальный` | 0 | [zxc67](https://gitverse.ru/zxc67/generator) |
 | 16 | **Dequar** | `БС` | 0 | [dequar](https://github.com/dequar/deqwl) |
 | 17 | **RaViraNet** | `Премиум` | 0 | [btsk161](https://github.com/btsk161/Freeinternet_byMygalaru.github.io) |
@@ -56,8 +56,8 @@
 | 29 | **Gidroksi (ЧС)** | `ЧС` | 0 | [gidro](https://gidroksi.fun) |
 | 30 | **Apex (БС)** | `БС` | 0 | [bikinitw22](https://gitverse.ru/bikinitw22/apelsintel) |
 | 31 | **Apex (ЧС)** | `ЧС` | 0 | [bikinitw22](https://gitverse.ru/bikinitw22/apelsintel) |
-| 32 | **Aetris (БС)** | `БС` | 0 | [flaafix](https://github.com/flaafix/AetrisVPN-white-list-lite) |
-| 33 | **Aetris (ЧС)** | `ЧС` | 0 | [flaafix](https://github.com/flaafix/AetrisVPN-black-list) |
+| 32 | **Aetris (БС)** | `БС` | **4** | [flaafix](https://github.com/flaafix/AetrisVPN-white-list-lite) |
+| 33 | **Aetris (ЧС)** | `ЧС` | **3** | [flaafix](https://github.com/flaafix/AetrisVPN-black-list) |
 | 34 | **sch2VPN** | `Normal` | 0 | [sch2VPN](https://happy-decoder.cc) |
 | 35 | **v2crackNG sub** | `Subs` | 0 | [Junify](https://junify.fun) |
 | 36 | **ЭтоНеЯ (БС)** | `БС` | 0 | [ЭтоНеЯ](https://hub.mos.ru/kfwl/etoneya) |
@@ -128,13 +128,13 @@
 | 101 | **SEKTANTTA/antibabkavpn (regular.txt)** | `GitHub Bypass` | 0 | [SEKTANTTA](https://github.com/SEKTANTTA/antibabkavpn) |
 | 102 | **SEKTANTTA/antibabkavpn (ru_only.txt)** | `GitHub Bypass` | 0 | [SEKTANTTA](https://github.com/SEKTANTTA/antibabkavpn) |
 | 103 | **Diversan313/apex-parser (README (alive_plain_full.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 104 | **Diversan313/apex-parser (README (alive_plain_bs.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 105 | **Diversan313/apex-parser (README (alive_full.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 104 | **Diversan313/apex-parser (README (alive_plain_bs.txt))** | `GitHub Bypass` | **2** | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 105 | **Diversan313/apex-parser (README (alive_full.txt))** | `GitHub Bypass` | **8** | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 106 | **Diversan313/apex-parser (README (alive_AI.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 107 | **Diversan313/apex-parser (README (alive_plain_full.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 108 | **Diversan313/apex-parser (README (alive_plain_bs.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 108 | **Diversan313/apex-parser (README (alive_plain_bs.txt))** | `GitHub Bypass` | **2** | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 109 | **Diversan313/apex-parser (README (alive_bl.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 110 | **Diversan313/apex-parser (README (alive_full.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 110 | **Diversan313/apex-parser (README (alive_full.txt))** | `GitHub Bypass` | **8** | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 111 | **Diversan313/apex-parser (README (alive_plain_bl.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 112 | **Diversan313/apex-parser (README (alive_plain_AI.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 113 | **Diversan313/apex-parser (README (alive_plain_AI.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
@@ -226,7 +226,7 @@
 | 199 | **kfwle/KfWL (README (KfWLcheck.txt))** | `GitHub БС` | 0 | [kfwle](https://github.com/kfwle/KfWL) |
 | 200 | **kfwle/KfWL (README (KfWL.txt))** | `GitHub БС` | 0 | [kfwle](https://github.com/kfwle/KfWL) |
 | 201 | **kfwle/KfWL (KfWL.txt)** | `GitHub БС` | 0 | [kfwle](https://github.com/kfwle/KfWL) |
-| 202 | **FalerChannel/FalerChannel (README (vl.txt))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
+| 202 | **FalerChannel/FalerChannel (README (vl.txt))** | `GitHub Bypass` | **31** | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
 | 203 | **lanopivijo93782-ops/hiddify-vless-xhttp-parser (sub/subscription.txt)** | `GitHub Bypass` | 0 | [lanopivijo93782-ops](https://github.com/lanopivijo93782-ops/hiddify-vless-xhttp-parser) |
 | 204 | **lanopivijo93782-ops/hiddify-vless-xhttp-parser (sub/vless.txt)** | `GitHub Bypass` | 0 | [lanopivijo93782-ops](https://github.com/lanopivijo93782-ops/hiddify-vless-xhttp-parser) |
 | 205 | **Diversan313/apex-parser (README (alive_plain_hysteria2.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
@@ -257,11 +257,11 @@
 | 230 | **pie-with-jam/PulseProxy (README (V2.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 231 | **pie-with-jam/PulseProxy (README (mixed_iran.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 232 | **pie-with-jam/PulseProxy (README (vl.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
-| 233 | **pie-with-jam/PulseProxy (README (BLACK_FULL.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
+| 233 | **pie-with-jam/PulseProxy (README (BLACK_FULL.txt))** | `GitHub Bypass` | **1** | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 234 | **NiREvil/vless (README (Eternity))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 235 | **NiREvil/vless (README (mix))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 236 | **NiREvil/vless (README (Ss))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
-| 237 | **NiREvil/vless (README (Germany.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
+| 237 | **NiREvil/vless (README (Germany.txt))** | `GitHub Bypass` | **1** | [NiREvil](https://github.com/NiREvil/vless) |
 | 238 | **NiREvil/vless (README (ss))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 239 | **NiREvil/vless (README (V2RAY_BASE64.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 240 | **NiREvil/vless (README (MatnOfficial))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
@@ -299,7 +299,7 @@
 | 272 | **NiREvil/vless (README (vless.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 273 | **NiREvil/vless (README (vless.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 274 | **NiREvil/vless (README (PL.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
-| 275 | **NiREvil/vless (README (Germany.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
+| 275 | **NiREvil/vless (README (Germany.txt))** | `GitHub Bypass` | **1** | [NiREvil](https://github.com/NiREvil/vless) |
 | 276 | **NiREvil/vless (README (ss.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 277 | **NiREvil/vless (README (trojan.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 278 | **NiREvil/vless (README (ZA.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
