@@ -5434,5 +5434,101 @@
     "is_bs": false,
     "discovered_at": "2026-12-03 09:29:06 UTC",
     "id": 500
+  },
+  {
+    "name": "splatedk-web/vless-splate-configs-country (README (ai.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ai.txt",
+    "author": "splatedk-web",
+    "link": "https://github.com/splatedk-web/vless-splate-configs-country",
+    "stars": 18,
+    "keys_count": 69,
+    "is_bs": false,
+    "discovered_at": "2026-12-14 10:33:42 UTC",
+    "id": 501
+  },
+  {
+    "name": "splatedk-web/vless-splate-configs-country (README (only_vless.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/only_vless.txt",
+    "author": "splatedk-web",
+    "link": "https://github.com/splatedk-web/vless-splate-configs-country",
+    "stars": 18,
+    "keys_count": 53,
+    "is_bs": false,
+    "discovered_at": "2026-12-14 10:33:43 UTC",
+    "id": 502
+  },
+  {
+    "name": "splatedk-web/vless-splate-configs-country (README (whitelist.txt))",
+    "category": "GitHub БС",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt",
+    "author": "splatedk-web",
+    "link": "https://github.com/splatedk-web/vless-splate-configs-country",
+    "stars": 18,
+    "keys_count": 9,
+    "is_bs": true,
+    "discovered_at": "2026-12-14 10:33:44 UTC",
+    "id": 503
+  },
+  {
+    "name": "splatedk-web/vless-splate-configs-country (README (vless.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt",
+    "author": "splatedk-web",
+    "link": "https://github.com/splatedk-web/vless-splate-configs-country",
+    "stars": 18,
+    "keys_count": 78,
+    "is_bs": false,
+    "discovered_at": "2026-12-14 10:33:45 UTC",
+    "id": 504
+  },
+  {
+    "name": "splatedk-web/vless-splate-configs-country (README (ru_youtube.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru_youtube.txt",
+    "author": "splatedk-web",
+    "link": "https://github.com/splatedk-web/vless-splate-configs-country",
+    "stars": 18,
+    "keys_count": 34,
+    "is_bs": false,
+    "discovered_at": "2026-12-14 10:33:48 UTC",
+    "id": 505
+  },
+  {
+    "name": "splatedk-web/vless-splate-configs-country (README (ru.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru.txt",
+    "author": "splatedk-web",
+    "link": "https://github.com/splatedk-web/vless-splate-configs-country",
+    "stars": 18,
+    "keys_count": 6,
+    "is_bs": false,
+    "discovered_at": "2026-12-14 10:33:49 UTC",
+    "id": 506
+  },
+  {
+    "name": "Diversan313/apex-parser (README (alive_plain_trojan.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/other/protocols/trojan/alive_plain_trojan.txt",
+    "author": "Diversan313",
+    "link": "https://github.com/Diversan313/apex-parser",
+    "stars": 34,
+    "keys_count": 2,
+    "is_bs": false,
+    "discovered_at": "2026-12-14 10:34:11 UTC",
+    "id": 507
+  },
+  {
+    "name": "NiREvil/vless (README (Croatia.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/Croatia.txt",
+    "author": "NiREvil",
+    "link": "https://github.com/NiREvil/vless",
+    "stars": 1405,
+    "keys_count": 8,
+    "is_bs": false,
+    "discovered_at": "2026-12-14 10:35:57 UTC",
+    "id": 508
   }
 ]
