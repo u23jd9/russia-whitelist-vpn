@@ -5530,5 +5530,29 @@
     "is_bs": false,
     "discovered_at": "2026-12-14 10:35:57 UTC",
     "id": 508
+  },
+  {
+    "name": "Diversan313/apex-parser (README (alive_hysteria2.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/other/protocols/hysteria2/alive_hysteria2.txt",
+    "author": "Diversan313",
+    "link": "https://github.com/Diversan313/apex-parser",
+    "stars": 34,
+    "keys_count": 20,
+    "is_bs": false,
+    "discovered_at": "2026-12-15 13:07:34 UTC",
+    "id": 509
+  },
+  {
+    "name": "Diversan313/apex-parser (README (alive_plain_ss.txt))",
+    "category": "GitHub Bypass",
+    "url": "https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/other/protocols/ss/alive_plain_ss.txt",
+    "author": "Diversan313",
+    "link": "https://github.com/Diversan313/apex-parser",
+    "stars": 34,
+    "keys_count": 40,
+    "is_bs": false,
+    "discovered_at": "2026-12-15 13:08:02 UTC",
+    "id": 510
   }
 ]

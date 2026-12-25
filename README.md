@@ -3,8 +3,8 @@
 > **Автоматически валидированный каталог серверов для работы в белых списках мобильных операторов РФ и обхода DPI.**
 > Все серверы протестированы на сквозное соединение с **YouTube** и ресурсами Google.
 
-📅 **Последнее обновление:** `2026-12-15 13:06:19 UTC`  
-⚡ **Проверенных рабочих серверов:** `51` шт. (из них строго в БС: `45` шт.)
+📅 **Последнее обновление:** `2026-12-25 11:46:00 UTC`  
+⚡ **Проверенных рабочих серверов:** `54` шт. (из них строго в БС: `54` шт.)
 
 ---
 
@@ -47,17 +47,17 @@
 | 20 | **Shatak** | `RU VLESS` | 0 | [ShatakVPN](https://github.com/ShatakVPN/ConfigForge-V2Ray) |
 | 21 | **Ghost** | `БС` | 0 | [ewecrow78-gif](https://github.com/ewecrow78-gif/whitelist1) |
 | 22 | **VPN From Kirill** | `Free` | 0 | [Kirill](https://free.vpn-from-kirill.workers.dev/) |
-| 23 | **HardVPN** | `LTE БС` | **7** | [ksenkovsolo](https://github.com/ksenkovsolo/HardVPN-bypass-WhiteLists-) |
+| 23 | **HardVPN** | `LTE БС` | 0 | [ksenkovsolo](https://github.com/ksenkovsolo/HardVPN-bypass-WhiteLists-) |
 | 24 | **MobilVPN** | `Gist` | 0 | [MobilVPN](https://gist.github.com/MobilVPN) |
 | 25 | **Vlesstrojan** | `RU White All` | 0 | [kort0881](https://github.com/kort0881/vpn-checker-backend) |
 | 26 | **Kizяк (БС)** | `БС` | 0 | [Maskkost93](https://github.com/Maskkost93/kizyak-vpn-4.0) |
 | 27 | **Kizяк (ЧС)** | `ЧС` | 0 | [Maskkost93](https://github.com/Maskkost93/kizyak-vpn-4.0) |
 | 28 | **Gidroksi (БС)** | `БС` | 0 | [gidro](https://gitverse.ru/gidro/white) |
 | 29 | **Gidroksi (ЧС)** | `ЧС` | 0 | [gidro](https://gidroksi.fun) |
-| 30 | **Apex (БС)** | `БС` | **3** | [bikinitw22](https://gitverse.ru/bikinitw22/apelsintel) |
-| 31 | **Apex (ЧС)** | `ЧС` | **4** | [bikinitw22](https://gitverse.ru/bikinitw22/apelsintel) |
-| 32 | **Aetris (БС)** | `БС` | **3** | [flaafix](https://github.com/flaafix/AetrisVPN-white-list-lite) |
-| 33 | **Aetris (ЧС)** | `ЧС` | **3** | [flaafix](https://github.com/flaafix/AetrisVPN-black-list) |
+| 30 | **Apex (БС)** | `БС` | 0 | [bikinitw22](https://gitverse.ru/bikinitw22/apelsintel) |
+| 31 | **Apex (ЧС)** | `ЧС` | 0 | [bikinitw22](https://gitverse.ru/bikinitw22/apelsintel) |
+| 32 | **Aetris (БС)** | `БС` | 0 | [flaafix](https://github.com/flaafix/AetrisVPN-white-list-lite) |
+| 33 | **Aetris (ЧС)** | `ЧС` | 0 | [flaafix](https://github.com/flaafix/AetrisVPN-black-list) |
 | 34 | **sch2VPN** | `Normal` | 0 | [sch2VPN](https://happy-decoder.cc) |
 | 35 | **v2crackNG sub** | `Subs` | 0 | [Junify](https://junify.fun) |
 | 36 | **ЭтоНеЯ (БС)** | `БС` | 0 | [ЭтоНеЯ](https://hub.mos.ru/kfwl/etoneya) |
@@ -66,7 +66,7 @@
 | 39 | **ЭтоНеЯ (Gemini)** | `Gemini` | 0 | [ЭтоНеЯ](https://etoneya.su) |
 | 40 | **HAPPiVPN (JSON)** | `JSON` | 0 | [gooseteam-hackers](https://github.com/gooseteam-hackers/freevpn-cracks) |
 | 41 | **HAPPiVPN (Default)** | `Default` | 0 | [gooseteam-hackers](https://github.com/gooseteam-hackers/freevpn-cracks) |
-| 42 | **KFWL (БС)** | `БС` | **1** | [KFWL](https://hub.mos.ru/kfwl/auto) |
+| 42 | **KFWL (БС)** | `БС` | 0 | [KFWL](https://hub.mos.ru/kfwl/auto) |
 | 43 | **KFWL (ЧС)** | `ЧС` | 0 | [KFWL](https://hub.mos.ru/kfwl/auto) |
 | 44 | **KFWL (Gemini)** | `Gemini` | 0 | [KFWL](https://hub.mos.ru/kfwl/auto) |
 | 45 | **KFWL (Full ЧС)** | `Full ЧС` | 0 | [KFWL](https://hub.mos.ru/kfwl/auto) |
@@ -83,7 +83,7 @@
 | 56 | **igareck/vpn-configs-for-russia (BLACK_SS_WEAK_DPI_RUS.txt)** | `GitHub Bypass` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 57 | **igareck/vpn-configs-for-russia (BLACK_VLESS_RUS.txt)** | `GitHub Bypass` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 58 | **igareck/vpn-configs-for-russia (BLACK_SS+All_RUS.txt)** | `GitHub Bypass` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
-| 59 | **igareck/vpn-configs-for-russia (Vless-Reality-White-Lists-Rus-Mobile.txt)** | `GitHub БС` | **1** | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
+| 59 | **igareck/vpn-configs-for-russia (Vless-Reality-White-Lists-Rus-Mobile.txt)** | `GitHub БС` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 60 | **igareck/vpn-configs-for-russia (BLACK_VLESS_RUS_mobile.txt)** | `GitHub Bypass` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 61 | **igareck/vpn-configs-for-russia (WHITE-CIDR-RU-checked.txt)** | `GitHub БС` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
 | 62 | **igareck/vpn-configs-for-russia (WHITE-CIDR-RU-all.txt)** | `GitHub БС` | 0 | [igareck](https://github.com/igareck/vpn-configs-for-russia) |
@@ -113,7 +113,7 @@
 | 86 | **pyatovsergey0105-maker/Bingo-VPN (White_spiski)** | `GitHub БС` | 0 | [pyatovsergey0105-maker](https://github.com/pyatovsergey0105-maker/Bingo-VPN) |
 | 87 | **flaafix/AetrisVPN (AetrisVPN.txt)** | `GitHub Bypass` | 0 | [flaafix](https://github.com/flaafix/AetrisVPN) |
 | 88 | **MrRabbitson/RabbitProxyZ-proxy-list (README (whitelists.txt))** | `GitHub БС` | 0 | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
-| 89 | **MrRabbitson/RabbitProxyZ-proxy-list (sub.txt)** | `GitHub Bypass` | **9** | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
+| 89 | **MrRabbitson/RabbitProxyZ-proxy-list (sub.txt)** | `GitHub Bypass` | 0 | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
 | 90 | **MrRabbitson/RabbitProxyZ-proxy-list (README (sub.txt))** | `GitHub Bypass` | 0 | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
 | 91 | **MrRabbitson/RabbitProxyZ-proxy-list (lite.txt)** | `GitHub Bypass` | 0 | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
 | 92 | **MrRabbitson/RabbitProxyZ-proxy-list (README (lite.txt))** | `GitHub Bypass` | 0 | [MrRabbitson](https://github.com/MrRabbitson/RabbitProxyZ-proxy-list) |
@@ -153,10 +153,10 @@
 | 126 | **wlunlocker/vpn-configs (README (whitelist_cidr1_ru.txt))** | `GitHub БС` | 0 | [wlunlocker](https://github.com/wlunlocker/vpn-configs) |
 | 127 | **wlunlocker/vpn-configs (README (ByeWhiteLists2.txt))** | `GitHub БС` | 0 | [wlunlocker](https://github.com/wlunlocker/vpn-configs) |
 | 128 | **wlunlocker/vpn-configs (README (1.txt))** | `GitHub Bypass` | 0 | [wlunlocker](https://github.com/wlunlocker/vpn-configs) |
-| 129 | **wlunlocker/vpn-configs (README (whitelist_all.txt))** | `GitHub БС` | **2** | [wlunlocker](https://github.com/wlunlocker/vpn-configs) |
+| 129 | **wlunlocker/vpn-configs (README (whitelist_all.txt))** | `GitHub БС` | 0 | [wlunlocker](https://github.com/wlunlocker/vpn-configs) |
 | 130 | **wlunlocker/vpn-configs (README (BLACK_VLESS_RUS_mobile.txt))** | `GitHub Bypass` | 0 | [wlunlocker](https://github.com/wlunlocker/vpn-configs) |
 | 131 | **FalerChannel/FalerChannel (README (configs))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
-| 132 | **FalerChannel/FalerChannel (README (whitelistkeys))** | `GitHub БС` | **1** | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
+| 132 | **FalerChannel/FalerChannel (README (whitelistkeys))** | `GitHub БС` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
 | 133 | **FalerChannel/FalerChannel (README (5Frid_Notorgamers))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
 | 134 | **FalerChannel/FalerChannel (README (3Wend_Notorgamers))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
 | 135 | **FalerChannel/FalerChannel (README (7Sand_Notorgamers))** | `GitHub Bypass` | 0 | [FalerChannel](https://github.com/FalerChannel/FalerChannel) |
@@ -179,7 +179,7 @@
 | 152 | **Liafanx/AZ-WARP (README (install.sh))** | `GitHub Bypass` | 0 | [Liafanx](https://github.com/Liafanx/AZ-WARP) |
 | 153 | **AmazingCoderA/PypsCFG (README (LiteBlackList.b64))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 154 | **AmazingCoderA/PypsCFG (README (LiteBlackList.txt))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
-| 155 | **AmazingCoderA/PypsCFG (README (WhiteList.b64))** | `GitHub БС` | **1** | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
+| 155 | **AmazingCoderA/PypsCFG (README (WhiteList.b64))** | `GitHub БС` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 156 | **AmazingCoderA/PypsCFG (README (LiteWhiteList.b64))** | `GitHub БС` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 157 | **AmazingCoderA/PypsCFG (README (BlackHy2Trojan.b64))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 158 | **AmazingCoderA/PypsCFG (README (LiteBlackListChecked.b64))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
@@ -187,7 +187,7 @@
 | 160 | **AmazingCoderA/PypsCFG (README (LiteBlackListChecked.txt))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 161 | **AmazingCoderA/PypsCFG (README (LiteWhiteListChecked.b64))** | `GitHub БС` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 162 | **AmazingCoderA/PypsCFG (README (BlackHy2Trojan.txt))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
-| 163 | **AmazingCoderA/PypsCFG (README (WhiteFiltredHy2VlessTrojan.txt))** | `GitHub БС` | **13** | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
+| 163 | **AmazingCoderA/PypsCFG (README (WhiteFiltredHy2VlessTrojan.txt))** | `GitHub БС` | **54** | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 164 | **AmazingCoderA/PypsCFG (README (merged_all.txt))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 165 | **AmazingCoderA/PypsCFG (README (BlackFiltredHy2VlessTrojan.txt))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
 | 166 | **AmazingCoderA/PypsCFG (README (BlackFiltredHy2VlessTrojan.b64))** | `GitHub Bypass` | 0 | [AmazingCoderA](https://github.com/AmazingCoderA/PypsCFG) |
@@ -244,7 +244,7 @@
 | 217 | **Diversan313/apex-parser (README (alive_trojan.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 218 | **Diversan313/apex-parser (README (alive_hysteria2.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 219 | **Diversan313/apex-parser (README (alive_plain_CF.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
-| 220 | **pie-with-jam/PulseProxy (README (vless))** | `GitHub Bypass` | **1** | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
+| 220 | **pie-with-jam/PulseProxy (README (vless))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 221 | **pie-with-jam/PulseProxy (README (vless.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 222 | **pie-with-jam/PulseProxy (README (all_configs.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 223 | **pie-with-jam/PulseProxy (README (mixed_iran.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
@@ -256,7 +256,7 @@
 | 229 | **pie-with-jam/PulseProxy (README (sub))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 230 | **pie-with-jam/PulseProxy (README (V2.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 231 | **pie-with-jam/PulseProxy (README (mixed_iran.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
-| 232 | **pie-with-jam/PulseProxy (README (vl.txt))** | `GitHub Bypass` | **2** | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
+| 232 | **pie-with-jam/PulseProxy (README (vl.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 233 | **pie-with-jam/PulseProxy (README (BLACK_FULL.txt))** | `GitHub Bypass` | 0 | [pie-with-jam](https://github.com/pie-with-jam/PulseProxy) |
 | 234 | **NiREvil/vless (README (Eternity))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
 | 235 | **NiREvil/vless (README (mix))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
@@ -533,6 +533,8 @@
 | 506 | **splatedk-web/vless-splate-configs-country (README (ru.txt))** | `GitHub Bypass` | 0 | [splatedk-web](https://github.com/splatedk-web/vless-splate-configs-country) |
 | 507 | **Diversan313/apex-parser (README (alive_plain_trojan.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 | 508 | **NiREvil/vless (README (Croatia.txt))** | `GitHub Bypass` | 0 | [NiREvil](https://github.com/NiREvil/vless) |
+| 509 | **Diversan313/apex-parser (README (alive_hysteria2.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
+| 510 | **Diversan313/apex-parser (README (alive_plain_ss.txt))** | `GitHub Bypass` | 0 | [Diversan313](https://github.com/Diversan313/apex-parser) |
 
 ### 📚 Репозитории белых списков:
 - [`escapingworm/russia-whitelist`](https://github.com/escapingworm/russia-whitelist) — База IP-диапазонов мобильных операторов РФ.
